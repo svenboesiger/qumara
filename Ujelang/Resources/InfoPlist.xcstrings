@@ -1,0 +1,20 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Qumara" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Qumara" } }
+      }
+    },
+    "NSLocalNetworkUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Qumara verbindet sich direkt mit selbst gehosteten Matomo-Servern in deinem lokalen Netzwerk." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Qumara connects directly to self-hosted Matomo Analytics servers on your local network." } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,3030 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ actions per visit": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Aktionen pro Besuch"
+          }
+        }
+      }
+    },
+    "%@ and %lld more together sent %@ visits today.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ und %2$lld weitere haben heute zusammen %3$@ Besuche gebracht."
+          }
+        }
+      }
+    },
+    "%@ has no page views in this period.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ hat in diesem Zeitraum keine Seitenansichten."
+          }
+        }
+      }
+    },
+    "%@ in the last 7 days: %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ in den letzten 7 Tagen: %2$@."
+          }
+        }
+      }
+    },
+    "%@ is no longer available on this server.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ist auf diesem Server nicht mehr verfügbar."
+          }
+        }
+      }
+    },
+    "%@ pages not found today, usually %@ a day.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute %1$@ Seiten nicht gefunden, üblich: %2$@ pro Tag."
+          }
+        }
+      }
+    },
+    "%@ s": {
+      "comment": "A duration in seconds with one decimal, e.g. 3.4 s",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ s"
+          }
+        }
+      }
+    },
+    "%@ sent %@ visits today.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ hat heute %2$@ Besuche gebracht."
+          }
+        }
+      }
+    },
+    "%@ together sent %@ visits today.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ haben heute zusammen %2$@ Besuche gebracht."
+          }
+        }
+      }
+    },
+    "%@ with %lld views": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ mit %2$lld Seitenansicht"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ mit %2$lld Seitenansichten"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ with %2$lld view"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ with %2$lld views"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%@: %lld visitors in the last 30 minutes.": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@: %2$lld Besucher in den letzten 30 Minuten."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@: %2$lld Besucher in den letzten 30 Minuten."
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@: %2$lld visitor in the last 30 minutes."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@: %2$lld visitors in the last 30 minutes."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%@: %lld visits the week before.": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@: %2$lld Besuch in der Woche davor."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@: %2$lld Besuche in der Woche davor."
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@: %2$lld visit the week before."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@: %2$lld visits the week before."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld Days": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Tag"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Tage"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Day"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld conversions": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Konversion"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Konversionen"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld conversion"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld conversions"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld new conversions today (%@ in total)": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld neue Konversion heute (%2$@ insgesamt)"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld neue Konversionen heute (%2$@ insgesamt)"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld new conversion today (%2$@ in total)"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld new conversions today (%2$@ in total)"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld unique visitors": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld eindeutiger Besucher"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld eindeutige Besucher"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld unique visitor"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld unique visitors"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld visits": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Besuch"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Besuche"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld visit"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld visits"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld visits, %@ fewer than the period before": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld Besuch, %2$@ weniger als im Zeitraum davor"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld Besuche, %2$@ weniger als im Zeitraum davor"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld visit, %2$@ fewer than the period before"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld visits, %2$@ fewer than the period before"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld visits, %@ more than the period before": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld Besuch, %2$@ mehr als im Zeitraum davor"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld Besuche, %2$@ mehr als im Zeitraum davor"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld visit, %2$@ more than the period before"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$lld visits, %2$@ more than the period before"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld visits, about as many as the period before": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Besuch, etwa so viele wie im Zeitraum davor"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Besuche, etwa so viele wie im Zeitraum davor"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld visit, about as many as the period before"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld visits, about as many as the period before"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "1 Day": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Tag"
+          }
+        }
+      }
+    },
+    "1 MONTH": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 MONAT"
+          }
+        }
+      }
+    },
+    "1 Month": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Monat"
+          }
+        }
+      }
+    },
+    "1 WEEK": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 WOCHE"
+          }
+        }
+      }
+    },
+    "1 Week": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Woche"
+          }
+        }
+      }
+    },
+    "1D": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1T"
+          }
+        }
+      }
+    },
+    "1M": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1M"
+          }
+        }
+      }
+    },
+    "1W": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1W"
+          }
+        }
+      }
+    },
+    "30D": {
+      "comment": "Last 30 days, period picker",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30T"
+          }
+        }
+      }
+    },
+    "7D": {
+      "comment": "Last 7 days, period picker",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7T"
+          }
+        }
+      }
+    },
+    "ACTIONS": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AKTIONEN"
+          }
+        }
+      }
+    },
+    "AI Agent Actions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktionen von KI-Agenten"
+          }
+        }
+      }
+    },
+    "AI Agent Visits": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuche von KI-Agenten"
+          }
+        }
+      }
+    },
+    "AI Agents": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KI-Agenten"
+          }
+        }
+      }
+    },
+    "AI Assistants": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KI-Assistenten"
+          }
+        }
+      }
+    },
+    "AI Chatbots": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KI-Chatbots"
+          }
+        }
+      }
+    },
+    "AVG. TIME": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø ZEIT"
+          }
+        }
+      }
+    },
+    "Acquired Visits": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gewonnene Besuche"
+          }
+        }
+      }
+    },
+    "Acquisition": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Akquisition"
+          }
+        }
+      }
+    },
+    "Action": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktion"
+          }
+        }
+      }
+    },
+    "Actions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktionen"
+          }
+        }
+      }
+    },
+    "Assistant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assistent"
+          }
+        }
+      }
+    },
+    "Audience": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publikum"
+          }
+        }
+      }
+    },
+    "Average time on site: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchschnittliche Aufenthaltsdauer: %@"
+          }
+        }
+      }
+    },
+    "Avg. Time on Site": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø Aufenthaltsdauer"
+          }
+        }
+      }
+    },
+    "BOUNCE RATE": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ABSPRUNGS­RATE"
+          }
+        }
+      }
+    },
+    "Biggest fall among countries: %@, from %@ to %@ (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größter Rückgang bei den Ländern: %1$@, von %2$@ auf %3$@ (%4$@)"
+          }
+        }
+      }
+    },
+    "Biggest fall among pages: %@, from %@ to %@ (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größter Rückgang bei den Seiten: %1$@, von %2$@ auf %3$@ (%4$@)"
+          }
+        }
+      }
+    },
+    "Biggest fall among referrers: %@, from %@ to %@ (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größter Rückgang bei den Verweisen: %1$@, von %2$@ auf %3$@ (%4$@)"
+          }
+        }
+      }
+    },
+    "Biggest fall: %@ (%@).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größter Rückgang: %1$@ (%2$@)."
+          }
+        }
+      }
+    },
+    "Biggest rise among countries: %@, from %@ to %@ (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größter Anstieg bei den Ländern: %1$@, von %2$@ auf %3$@ (%4$@)"
+          }
+        }
+      }
+    },
+    "Biggest rise among pages: %@, from %@ to %@ (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größter Anstieg bei den Seiten: %1$@, von %2$@ auf %3$@ (%4$@)"
+          }
+        }
+      }
+    },
+    "Biggest rise among referrers: %@, from %@ to %@ (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größter Anstieg bei den Verweisen: %1$@, von %2$@ auf %3$@ (%4$@)"
+          }
+        }
+      }
+    },
+    "Biggest rise: %@ (%@).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größter Anstieg: %1$@ (%2$@)."
+          }
+        }
+      }
+    },
+    "Bounce Rate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Absprungs­rate"
+          }
+        }
+      }
+    },
+    "Bounce rate: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Absprungsrate: %@"
+          }
+        }
+      }
+    },
+    "Broken Pages Requested by AI Chatbots": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Von KI-Chatbots angefragte fehlerhafte Seiten"
+          }
+        }
+      }
+    },
+    "Browser": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browser"
+          }
+        }
+      }
+    },
+    "Browsers": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browser"
+          }
+        }
+      }
+    },
+    "Campaign": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kampagne"
+          }
+        }
+      }
+    },
+    "Campaign Medium": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kampagnenmedium"
+          }
+        }
+      }
+    },
+    "Campaign Mediums": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kampagnenmedien"
+          }
+        }
+      }
+    },
+    "Campaign Name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kampagnenname"
+          }
+        }
+      }
+    },
+    "Campaign Names": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kampagnennamen"
+          }
+        }
+      }
+    },
+    "Campaign Source": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kampagnenquelle"
+          }
+        }
+      }
+    },
+    "Campaign Sources": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kampagnenquellen"
+          }
+        }
+      }
+    },
+    "Campaigns": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kampagnen"
+          }
+        }
+      }
+    },
+    "Category": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kategorie"
+          }
+        }
+      }
+    },
+    "Channel": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanal"
+          }
+        }
+      }
+    },
+    "Channel Types": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanaltypen"
+          }
+        }
+      }
+    },
+    "Cities": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Städte"
+          }
+        }
+      }
+    },
+    "City": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stadt"
+          }
+        }
+      }
+    },
+    "Clicks": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klicks"
+          }
+        }
+      }
+    },
+    "Connected, but this token cannot view any site.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbunden, aber dieser Token hat auf keine Website Zugriff."
+          }
+        }
+      }
+    },
+    "Conversion rate: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konversionsrate: %@"
+          }
+        }
+      }
+    },
+    "Conversions: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konversionen: %@"
+          }
+        }
+      }
+    },
+    "Countries": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Länder"
+          }
+        }
+      }
+    },
+    "Country": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Land"
+          }
+        }
+      }
+    },
+    "Country %@: %@ with %lld visits": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Land %1$@: %2$@ mit %3$lld Besuch"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Land %1$@: %2$@ mit %3$lld Besuchen"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Country %1$@: %2$@ with %3$lld visit"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Country %1$@: %2$@ with %3$lld visits"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Custom Dimensions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benutzerdefinierte Dimensionen"
+          }
+        }
+      }
+    },
+    "Demo data.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beispieldaten."
+          }
+        }
+      }
+    },
+    "Device Type": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gerätetyp"
+          }
+        }
+      }
+    },
+    "Device Types": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gerätetypen"
+          }
+        }
+      }
+    },
+    "Direct Entry": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Direkte Zugriffe"
+          }
+        }
+      }
+    },
+    "DOM Completion": {
+      "comment": "Page speed phase: images and styles load",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DOM-Fertigstellung"
+          }
+        }
+      }
+    },
+    "DOM Processing": {
+      "comment": "Page speed phase: the browser reads the page",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DOM-Verarbeitung"
+          }
+        }
+      }
+    },
+    "Downloads": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloads"
+          }
+        }
+      }
+    },
+    "Entrances": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingänge"
+          }
+        }
+      }
+    },
+    "Entry Pages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstiegsseiten"
+          }
+        }
+      }
+    },
+    "Event Actions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ereignisaktionen"
+          }
+        }
+      }
+    },
+    "Event Categories": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ereigniskategorien"
+          }
+        }
+      }
+    },
+    "Event Names": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ereignisnamen"
+          }
+        }
+      }
+    },
+    "Events": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ereignisse"
+          }
+        }
+      }
+    },
+    "Exit Pages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausstiegsseiten"
+          }
+        }
+      }
+    },
+    "Exits": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausstiege"
+          }
+        }
+      }
+    },
+    "Failed to construct request URL.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Anfrage-URL konnte nicht erstellt werden."
+          }
+        }
+      }
+    },
+    "File": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datei"
+          }
+        }
+      }
+    },
+    "Goal %@: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziel %1$@: %2$@"
+          }
+        }
+      }
+    },
+    "HTTP error %lld.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTTP-Fehler %lld."
+          }
+        }
+      }
+    },
+    "Hits": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zugriffe"
+          }
+        }
+      }
+    },
+    "IPv6 link-local (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "link-lokale IPv6-Adresse (%@)"
+          }
+        }
+      }
+    },
+    "IPv6 loopback (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPv6-Loopback (%@)"
+          }
+        }
+      }
+    },
+    "IPv6 private local (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "private IPv6-Adresse (%@)"
+          }
+        }
+      }
+    },
+    "Insecure HTTP is disabled for %@. Enable insecure HTTP or switch to HTTPS.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unverschlüsseltes HTTP ist für %@ deaktiviert. Aktiviere HTTP oder wechsle zu HTTPS."
+          }
+        }
+      }
+    },
+    "Keyword": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchbegriff"
+          }
+        }
+      }
+    },
+    "LAST 30 DAYS": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LETZTE 30 TAGE"
+          }
+        }
+      }
+    },
+    "LAST 30D": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LETZTE 30 T"
+          }
+        }
+      }
+    },
+    "LAST 7 DAYS": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LETZTE 7 TAGE"
+          }
+        }
+      }
+    },
+    "LAST 7D": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LETZTE 7 T"
+          }
+        }
+      }
+    },
+    "Last 12 Months": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte 12 Monate"
+          }
+        }
+      }
+    },
+    "Last 30 Days": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte 30 Tage"
+          }
+        }
+      }
+    },
+    "Last 7 Days": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte 7 Tage"
+          }
+        }
+      }
+    },
+    "Last week: %lld visits": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Letzte Woche: %lld Besuch"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Letzte Woche: %lld Besuche"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Last week: %lld visit"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Last week: %lld visits"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Last week: %lld visits (%@)": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Letzte Woche: %1$lld Besuch (%2$@)"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Letzte Woche: %1$lld Besuche (%2$@)"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Last week: %1$lld visit (%2$@)"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Last week: %1$lld visits (%2$@)"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Link": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link"
+          }
+        }
+      }
+    },
+    "Live data is not available on this server.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Daten sind auf diesem Server nicht verfügbar."
+          }
+        }
+      }
+    },
+    "MONTH": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MONAT"
+          }
+        }
+      }
+    },
+    "Matomo API error: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matomo-API-Fehler: %@"
+          }
+        }
+      }
+    },
+    "Missing authentication token for this Matomo server.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für diesen Matomo-Server fehlt der Token."
+          }
+        }
+      }
+    },
+    "Mo": {
+      "comment": "This month, period picker",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monat"
+          }
+        }
+      }
+    },
+    "Most visits: %@ (%@).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meiste Besuche: %1$@ (%2$@)."
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        }
+      }
+    },
+    "Network": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerk"
+          }
+        }
+      }
+    },
+    "Network error: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerkfehler: %@"
+          }
+        }
+      }
+    },
+    "New referrer: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuer Verweis: %@"
+          }
+        }
+      }
+    },
+    "No traffic: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Besuche: %@"
+          }
+        }
+      }
+    },
+    "No visits in this period": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Besuche in diesem Zeitraum"
+          }
+        }
+      }
+    },
+    "No visits today so far. Usual: %@ a day.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute bisher keine Besuche. Üblich: %@ pro Tag."
+          }
+        }
+      }
+    },
+    "No visits yesterday. Usual: %@ a day.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestern keine Besuche. Üblich: %@ pro Tag."
+          }
+        }
+      }
+    },
+    "Note on %@: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmerkung vom %1$@: %2$@"
+          }
+        }
+      }
+    },
+    "On Load": {
+      "comment": "Page speed phase: scripts run after loading",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On-Load"
+          }
+        }
+      }
+    },
+    "Operating System": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Betriebssystem"
+          }
+        }
+      }
+    },
+    "Operating Systems": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Betriebssysteme"
+          }
+        }
+      }
+    },
+    "Outlinks": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgehende Verweise"
+          }
+        }
+      }
+    },
+    "Page": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seite"
+          }
+        }
+      }
+    },
+    "Page %@: %@ with %lld pageviews": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Seite %1$@: %2$@ mit %3$lld Seitenansicht"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Seite %1$@: %2$@ mit %3$lld Seitenansichten"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Page %1$@: %2$@ with %3$lld pageview"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Page %1$@: %2$@ with %3$lld pageviews"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Page Titles": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seitentitel"
+          }
+        }
+      }
+    },
+    "Page URLs": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seiten-URLs"
+          }
+        }
+      }
+    },
+    "Pages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seiten"
+          }
+        }
+      }
+    },
+    "Pages Requested by AI Chatbots": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Von KI-Chatbots angefragte Seiten"
+          }
+        }
+      }
+    },
+    "Pages not found: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seiten nicht gefunden: %@"
+          }
+        }
+      }
+    },
+    "Pages took %@ on average yesterday, usually %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seiten brauchten gestern im Schnitt %1$@, üblich sind %2$@."
+          }
+        }
+      }
+    },
+    "Pageviews": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seiten­ansichten"
+          }
+        }
+      }
+    },
+    "Period: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeitraum: %@"
+          }
+        }
+      }
+    },
+    "Plain HTTP is only allowed on your local network or Tailscale. Use HTTPS.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unverschlüsseltes HTTP ist nur im lokalen Netzwerk oder über Tailscale erlaubt. Verwende HTTPS."
+          }
+        }
+      }
+    },
+    "Qumara couldn't reach your Matomo server. Try again later.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qumara konnte deinen Matomo-Server nicht erreichen. Versuch es später noch einmal."
+          }
+        }
+      }
+    },
+    "Qumara has no token for this server. Open Qumara to sign in again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qumara hat keinen Token für diesen Server. Öffne Qumara, um dich erneut anzumelden."
+          }
+        }
+      }
+    },
+    "Record day: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rekordtag: %@"
+          }
+        }
+      }
+    },
+    "Referrer %@: %@ with %lld visits": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Verweis %1$@: %2$@ mit %3$lld Besuch"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Verweis %1$@: %2$@ mit %3$lld Besuchen"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Referrer %1$@: %2$@ with %3$lld visit"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Referrer %1$@: %2$@ with %3$lld visits"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Region": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Region"
+          }
+        }
+      }
+    },
+    "Regions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regionen"
+          }
+        }
+      }
+    },
+    "Requests": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anfragen"
+          }
+        }
+      }
+    },
+    "Revenue drop: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umsatzrückgang: %@"
+          }
+        }
+      }
+    },
+    "Revenue spike: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umsatzanstieg: %@"
+          }
+        }
+      }
+    },
+    "Search Engine": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchmaschine"
+          }
+        }
+      }
+    },
+    "Search Engines": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchmaschinen"
+          }
+        }
+      }
+    },
+    "Search Keywords with No Results": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchbegriffe ohne Ergebnisse"
+          }
+        }
+      }
+    },
+    "Searches": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchanfragen"
+          }
+        }
+      }
+    },
+    "Segment: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segment: %@"
+          }
+        }
+      }
+    },
+    "Server": {
+      "comment": "Page speed phase: the server builds the page",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server"
+          }
+        }
+      }
+    },
+    "Server returned a non-HTTP response.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Server hat keine HTTP-Antwort geliefert."
+          }
+        }
+      }
+    },
+    "Site %lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website %lld"
+          }
+        }
+      }
+    },
+    "Site Search Keywords": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchbegriffe (interne Suche)"
+          }
+        }
+      }
+    },
+    "Site: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website: %@"
+          }
+        }
+      }
+    },
+    "Slow pages: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langsame Seiten: %@"
+          }
+        }
+      }
+    },
+    "Social Networks": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soziale Netzwerke"
+          }
+        }
+      }
+    },
+    "The Apple Account changed, so syncing servers with iCloud was turned off.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Apple Account hat gewechselt, deshalb wurde das Synchronisieren der Server mit iCloud ausgeschaltet."
+          }
+        }
+      }
+    },
+    "The Apple Account is unknown right now, so nothing was synced with iCloud.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Apple Account ist gerade nicht bekannt, deshalb wurde nichts mit iCloud synchronisiert."
+          }
+        }
+      }
+    },
+    "The servers, favourites and groups are too large for iCloud and were not synced.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server, Favoriten und Gruppen sind zu groß für iCloud und wurden nicht synchronisiert."
+          }
+        }
+      }
+    },
+    "THIS MONTH": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DIESER MONAT"
+          }
+        }
+      }
+    },
+    "THIS WEEK": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DIESE WOCHE"
+          }
+        }
+      }
+    },
+    "TODAY": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HEUTE"
+          }
+        }
+      }
+    },
+    "Tailscale IP (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale-IP (%@)"
+          }
+        }
+      }
+    },
+    "Tailscale IPv6 (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale-IPv6 (%@)"
+          }
+        }
+      }
+    },
+    "Tailscale MagicDNS (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tailscale MagicDNS (%@)"
+          }
+        }
+      }
+    },
+    "The request failed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Anfrage ist fehlgeschlagen."
+          }
+        }
+      }
+    },
+    "The saved server list could not be read and was reset.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die gespeicherte Serverliste konnte nicht gelesen werden und wurde zurückgesetzt."
+          }
+        }
+      }
+    },
+    "The saved server list could not be read and was reset. A copy was kept as %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die gespeicherte Serverliste konnte nicht gelesen werden und wurde zurückgesetzt. Eine Kopie wurde als %@ aufbewahrt."
+          }
+        }
+      }
+    },
+    "The server redirected to %@. Update the server URL.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Server hat auf %@ umgeleitet. Passe die Server-URL an."
+          }
+        }
+      }
+    },
+    "The server's answer was not in the expected format. Check that the URL points to Matomo.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Antwort des Servers hatte nicht das erwartete Format. Prüfe, ob die URL auf Matomo zeigt."
+          }
+        }
+      }
+    },
+    "These numbers are from %@; Qumara couldn't reach your server.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Zahlen sind von %@; Qumara konnte deinen Server nicht erreichen."
+          }
+        }
+      }
+    },
+    "This Month": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieser Monat"
+          }
+        }
+      }
+    },
+    "This Week": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Woche"
+          }
+        }
+      }
+    },
+    "This Year": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Jahr"
+          }
+        }
+      }
+    },
+    "This server has no sites for your token.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieser Server hat keine Websites für deinen Token."
+          }
+        }
+      }
+    },
+    "Title": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titel"
+          }
+        }
+      }
+    },
+    "Today": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute"
+          }
+        }
+      }
+    },
+    "Today so far: %@ revenue, %@ above the usual %@ a day.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute bisher: %1$@ Umsatz, %2$@ über den üblichen %3$@ pro Tag."
+          }
+        }
+      }
+    },
+    "Today so far: %@ visits, %@ above the usual %@ a day.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute bisher: %1$@ Besuche, %2$@ über den üblichen %3$@ pro Tag."
+          }
+        }
+      }
+    },
+    "Today so far: %@ visits, more than on any of the last 28 days (previous best: %@).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute bisher: %1$@ Besuche, mehr als an jedem der letzten 28 Tage (bisheriger Höchstwert: %2$@)."
+          }
+        }
+      }
+    },
+    "Top pages of %@ in the last 30 days: %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top-Seiten von %1$@ in den letzten 30 Tagen: %2$@."
+          }
+        }
+      }
+    },
+    "Top pages of %@ in the last 7 days: %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top-Seiten von %1$@ in den letzten 7 Tagen: %2$@."
+          }
+        }
+      }
+    },
+    "Top pages of %@ this month: %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top-Seiten von %1$@ diesen Monat: %2$@."
+          }
+        }
+      }
+    },
+    "Top pages of %@ this week: %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top-Seiten von %1$@ diese Woche: %2$@."
+          }
+        }
+      }
+    },
+    "Top pages of %@ today: %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top-Seiten von %1$@ heute: %2$@."
+          }
+        }
+      }
+    },
+    "Traffic drop: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besucherrückgang: %@"
+          }
+        }
+      }
+    },
+    "Traffic spike: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besucheranstieg: %@"
+          }
+        }
+      }
+    },
+    "Transfer": {
+      "comment": "Page speed phase: downloading the page",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Übertragung"
+          }
+        }
+      }
+    },
+    "UNIQUE VISITORS": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EINDEUTIGE BESUCHER"
+          }
+        }
+      }
+    },
+    "URL is malformed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die URL ist ungültig."
+          }
+        }
+      }
+    },
+    "URL is missing a scheme. Use https://.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der URL fehlt das Schema. Verwende https://."
+          }
+        }
+      }
+    },
+    "URL is missing a valid host.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der URL fehlt ein gültiger Host."
+          }
+        }
+      }
+    },
+    "Unique Actions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eindeutige Aktionen"
+          }
+        }
+      }
+    },
+    "Unique Visitors": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eindeutige Besucher"
+          }
+        }
+      }
+    },
+    "Unknown Matomo API error.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbekannter Matomo-API-Fehler."
+          }
+        }
+      }
+    },
+    "Unsupported URL scheme '%@'. Use https://.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht unterstütztes URL-Schema „%@“. Verwende https://."
+          }
+        }
+      }
+    },
+    "VISITS": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BESUCHE"
+          }
+        }
+      }
+    },
+    "Visits": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuche"
+          }
+        }
+      }
+    },
+    "Visits to %@ in the last 30 days: %@, %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuche auf %1$@ in den letzten 30 Tagen: %2$@, %3$@."
+          }
+        }
+      }
+    },
+    "Visits to %@ in the last 7 days: %@, %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuche auf %1$@ in den letzten 7 Tagen: %2$@, %3$@."
+          }
+        }
+      }
+    },
+    "Visits to %@ this month: %@, %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuche auf %1$@ diesen Monat: %2$@, %3$@."
+          }
+        }
+      }
+    },
+    "Visits to %@ this week: %@, %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuche auf %1$@ diese Woche: %2$@, %3$@."
+          }
+        }
+      }
+    },
+    "Visits to %@ today: %@, %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuche auf %1$@ heute: %2$@, %3$@."
+          }
+        }
+      }
+    },
+    "vs last month to the same day": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ggü. Vormonat bis zum gleichen Tag"
+          }
+        }
+      }
+    },
+    "vs last year to the same day": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ggü. Vorjahr bis zum gleichen Tag"
+          }
+        }
+      }
+    },
+    "vs the 30 days before, same time": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ggü. den 30 Tagen davor, gleiche Zeit"
+          }
+        }
+      }
+    },
+    "vs the 7 days before, same time": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ggü. den 7 Tagen davor, gleiche Zeit"
+          }
+        }
+      }
+    },
+    "vs the day before": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ggü. dem Tag davor"
+          }
+        }
+      }
+    },
+    "vs yesterday at this time": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ggü. gestern um diese Zeit"
+          }
+        }
+      }
+    },
+    "Website": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website"
+          }
+        }
+      }
+    },
+    "Websites": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Websites"
+          }
+        }
+      }
+    },
+    "Weekly summary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wochenbericht"
+          }
+        }
+      }
+    },
+    "Wk": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Woche"
+          }
+        }
+      }
+    },
+    "YEAR": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JAHR"
+          }
+        }
+      }
+    },
+    "YESTERDAY": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GESTERN"
+          }
+        }
+      }
+    },
+    "Yest": {
+      "comment": "Short for Yesterday in the period picker",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestern"
+          }
+        }
+      }
+    },
+    "Yesterday": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestern"
+          }
+        }
+      }
+    },
+    "Yesterday: %@ revenue, %@ above the usual %@ a day.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestern: %1$@ Umsatz, %2$@ über den üblichen %3$@ pro Tag."
+          }
+        }
+      }
+    },
+    "Yesterday: %@ revenue, %@ below the usual %@ a day.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestern: %1$@ Umsatz, %2$@ unter den üblichen %3$@ pro Tag."
+          }
+        }
+      }
+    },
+    "Yesterday: %@ visits, %@ above the usual %@ a day.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestern: %1$@ Besuche, %2$@ über den üblichen %3$@ pro Tag."
+          }
+        }
+      }
+    },
+    "Yesterday: %@ visits, %@ below the usual %@ a day.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestern: %1$@ Besuche, %2$@ unter den üblichen %3$@ pro Tag."
+          }
+        }
+      }
+    },
+    "Yr": {
+      "comment": "This year, period picker",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jahr"
+          }
+        }
+      }
+    },
+    "another address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "eine andere Adresse"
+          }
+        }
+      }
+    },
+    "down %@ percent": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "minus %@ Prozent"
+          }
+        }
+      }
+    },
+    "link-local IP (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "link-lokale IP (%@)"
+          }
+        }
+      }
+    },
+    "local hostname (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "lokaler Hostname (%@)"
+          }
+        }
+      }
+    },
+    "loopback IP (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loopback-IP (%@)"
+          }
+        }
+      }
+    },
+    "mDNS local host (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "lokaler mDNS-Host (%@)"
+          }
+        }
+      }
+    },
+    "n/a": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "k. A."
+          }
+        }
+      }
+    },
+    "new": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "neu"
+          }
+        }
+      }
+    },
+    "no change": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "unverändert"
+          }
+        }
+      }
+    },
+    "private LAN IP (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "private LAN-IP (%@)"
+          }
+        }
+      }
+    },
+    "up %@ percent": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "plus %@ Prozent"
+          }
+        }
+      }
+    },
+    "vs the %lld days before": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "ggü. dem Tag davor"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "ggü. den %lld Tagen davor"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "vs the day before"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "vs the %lld days before"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Target reached: %@": {
+      "comment": "Notification title: a site's monthly visits target was reached; the site's name",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monatsziel erreicht: %@"
+          }
+        }
+      }
+    },
+    "%@ visits this month.": {
+      "comment": "Notification body on the last day of the month: the month's visits, e.g. 10,420",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Besuche in diesem Monat."
+          }
+        }
+      }
+    },
+    "%@ visits this month, with %lld days to go.": {
+      "comment": "Notification body: the month's visits, e.g. 10,420, and the days left in the month",
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ Besuche in diesem Monat, noch %2$lld Tag."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ Besuche in diesem Monat, noch %2$lld Tage."
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ visits this month, with %2$lld day to go."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%1$@ visits this month, with %2$lld days to go."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "version": "1.3"
+}

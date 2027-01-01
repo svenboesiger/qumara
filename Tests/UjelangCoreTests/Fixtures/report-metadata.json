@@ -1,0 +1,223 @@
+[
+  {
+    "category": "Behaviour",
+    "subcategory": "General_Pages",
+    "name": "Page URLs",
+    "module": "Actions",
+    "action": "getPageUrls",
+    "dimension": "Page URL",
+    "metrics": {"nb_hits": "Pageviews", "nb_visits": "Visits"},
+    "processedMetrics": {"bounce_rate": "Bounce Rate", "exit_rate": "Exit Rate"},
+    "parameters": [],
+    "uniqueId": "Actions_getPageUrls",
+    "order": 5
+  },
+  {
+    "category": "Acquisition",
+    "subcategory": "Referrers_Websites",
+    "name": "Websites",
+    "module": "Referrers",
+    "action": "getWebsites",
+    "dimension": "Website",
+    "metrics": {"nb_visits": "Visits", "nb_actions": "Actions"},
+    "processedMetrics": {"conversion_rate": "Conversion Rate"},
+    "parameters": [],
+    "uniqueId": "Referrers_getWebsites",
+    "order": 12
+  },
+  {
+    "category": "Visitors",
+    "name": "Visits Summary",
+    "module": "VisitsSummary",
+    "action": "get",
+    "metrics": {"nb_visits": "Visits", "nb_uniq_visitors": "Unique Visitors"},
+    "processedMetrics": {"bounce_rate": "Bounce Rate"},
+    "parameters": [],
+    "uniqueId": "VisitsSummary_get",
+    "order": 1
+  },
+  {
+    "category": "Custom Dimensions",
+    "subcategory": "Plan",
+    "name": "Plan",
+    "module": "CustomDimensions",
+    "action": "getCustomDimension",
+    "dimension": "Plan",
+    "metrics": {"nb_visits": "Visits", "nb_actions": "Actions"},
+    "processedMetrics": {"bounce_rate": "Bounce Rate"},
+    "parameters": {"idDimension": 3},
+    "uniqueId": "CustomDimensions_getCustomDimension_idDimension--3",
+    "order": 40
+  },
+  {
+    "category": "Custom Dimensions",
+    "subcategory": "Customer type",
+    "name": "Customer type",
+    "module": "CustomDimensions",
+    "action": "getCustomDimension",
+    "dimension": "Customer type",
+    "metrics": {"nb_visits": "Visits"},
+    "parameters": {"idDimension": "4"},
+    "uniqueId": "CustomDimensions_getCustomDimension_idDimension--4",
+    "order": 41
+  },
+  {
+    "category": "AI Assistants",
+    "name": "AI Agents Overview",
+    "module": "AIAgents",
+    "action": "get",
+    "metrics": {
+      "nb_visits_ai_agent": "AI Agent Visits",
+      "nb_actions_ai_agent": "AI Agent Actions",
+      "nb_uniq_visitors_ai_agent": "AI Agent Unique Visitors",
+      "nb_users_ai_agent": "AI Agent Users",
+      "max_actions_ai_agent": "AI Agent Maximum Actions",
+      "nb_visits_human": "Human Visits",
+      "nb_actions_human": "Human Actions",
+      "nb_uniq_visitors_human": "Human Unique Visitors",
+      "nb_users_human": "Human Users",
+      "max_actions_human": "Human Maximum Actions"
+    },
+    "processedMetrics": {
+      "avg_time_on_site_ai_agent": "Avg. Duration of an AI Agent Visit (in sec)",
+      "nb_actions_per_visit_ai_agent": "Actions per AI Agent Visit",
+      "bounce_rate_ai_agent": "AI Agent Bounce Rate",
+      "avg_time_on_site_human": "Avg. Duration of a Human Visit (in sec)",
+      "nb_actions_per_visit_human": "Actions per Human Visit",
+      "bounce_rate_human": "Human Bounce Rate"
+    },
+    "parameters": [],
+    "uniqueId": "AIAgents_get",
+    "order": 50
+  },
+  {
+    "category": "AI Assistants",
+    "name": "AI Chatbots Overview",
+    "module": "BotTracking",
+    "action": "get",
+    "metrics": {
+      "BotTracking_AIChatbotsRequests": "Requests",
+      "BotTracking_AIChatbotsAcquiredVisits": "Acquired visits",
+      "BotTracking_AIChatbotsUniqueChatbots": "Unique chatbots",
+      "BotTracking_AIChatbotsUniquePageUrls": "Unique page URLs",
+      "BotTracking_AIChatbotsUniqueDocumentUrls": "Unique document URLs",
+      "BotTracking_AIChatbotsNotFoundRequests": "Not found requests",
+      "BotTracking_AIChatbotsServerErrorRequests": "Server error requests"
+    },
+    "processedMetrics": {
+      "BotTracking_AIChatbotsClickThroughRate": "Click-through rate"
+    },
+    "parameters": [],
+    "uniqueId": "BotTracking_get",
+    "order": 51
+  },
+  {
+    "category": "AI Assistants",
+    "name": "AI Chatbots",
+    "module": "BotTracking",
+    "action": "getAIChatbotRequests",
+    "dimension": "AI Chatbot Name",
+    "metrics": {
+      "requests": "Requests",
+      "page_requests": "Page requests",
+      "document_requests": "Document requests",
+      "visits_acquired": "Acquired visits"
+    },
+    "processedMetrics": [],
+    "parameters": [],
+    "uniqueId": "BotTracking_getAIChatbotRequests",
+    "order": 52
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Pages requested by AI chatbots",
+    "module": "BotTracking",
+    "action": "getAIChatbotContentPages",
+    "dimension": "Page URL",
+    "metrics": {
+      "requests": "Requests",
+      "server_error_5xx_requests": "Server errors (5xx)",
+      "page_not_found_404_requests": "Not found (404)"
+    },
+    "processedMetrics": {
+      "avg_server_time": "Avg. server time",
+      "avg_response_size": "Avg. response size"
+    },
+    "parameters": [],
+    "uniqueId": "BotTracking_getAIChatbotContentPages",
+    "order": 53
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Documents requested by AI chatbots",
+    "module": "BotTracking",
+    "action": "getAIChatbotContentDocuments",
+    "dimension": "Document URL",
+    "metrics": {
+      "requests": "Requests",
+      "server_error_5xx_requests": "Server errors (5xx)",
+      "page_not_found_404_requests": "Not found (404)"
+    },
+    "processedMetrics": {
+      "avg_server_time": "Avg. server time",
+      "avg_response_size": "Avg. response size"
+    },
+    "parameters": [],
+    "uniqueId": "BotTracking_getAIChatbotContentDocuments",
+    "order": 54
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Broken content",
+    "module": "BotTracking",
+    "action": "getAIChatbotBrokenContent",
+    "dimension": "URL",
+    "metrics": {
+      "total_broken_requests": "Broken requests",
+      "server_error_5xx_requests": "Server errors (5xx)",
+      "page_not_found_404_requests": "Not found (404)"
+    },
+    "processedMetrics": [],
+    "parameters": [],
+    "uniqueId": "BotTracking_getAIChatbotBrokenContent",
+    "order": 55
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Pages favoured by humans",
+    "module": "BotTracking",
+    "action": "getAIChatbotHumanFavouredPages",
+    "dimension": "Page URL",
+    "metrics": {
+      "unique_human_pageviews": "Unique human pageviews",
+      "ai_chatbot_requests": "AI chatbot requests",
+      "discrepancy_score": "Discrepancy score"
+    },
+    "processedMetrics": [],
+    "parameters": [],
+    "uniqueId": "BotTracking_getAIChatbotHumanFavouredPages",
+    "order": 56
+  },
+  {
+    "category": "AI Assistants",
+    "name": "Pages favoured by AI chatbots",
+    "module": "BotTracking",
+    "action": "getAIChatbotAIFavouredPages",
+    "dimension": "Page URL",
+    "metrics": {
+      "unique_human_pageviews": "Unique human pageviews",
+      "ai_chatbot_requests": "AI chatbot requests",
+      "discrepancy_score": "Discrepancy score"
+    },
+    "processedMetrics": [],
+    "parameters": [],
+    "uniqueId": "BotTracking_getAIChatbotAIFavouredPages",
+    "order": 57
+  },
+  {
+    "category": "Behaviour",
+    "name": "Broken entry without module",
+    "action": "getNothing",
+    "metrics": {"nb_visits": "Visits"}
+  }
+]

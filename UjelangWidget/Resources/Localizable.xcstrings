@@ -1,0 +1,1179 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        }
+      }
+    },
+    "%@ conversion rate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Konversionsrate"
+          }
+        }
+      }
+    },
+    "%@ from %@": {
+      "comment": "Top Sites widget: change since the period before and that period's visits, e.g. +36 from 52",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ ggü. %2$@"
+          }
+        }
+      }
+    },
+    "%@ revenue": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Umsatz"
+          }
+        }
+      }
+    },
+    "%@, %@": {
+      "comment": "VoiceOver: site name, visits",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%@, %@, %@ fewer than the period before (%@)": {
+      "comment": "VoiceOver: site name, visits, change, visits of the period before",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@, %3$@ weniger als im Zeitraum davor (%4$@)"
+          }
+        }
+      }
+    },
+    "%@, %@, %@ more than the period before (%@)": {
+      "comment": "VoiceOver: site name, visits, change, visits of the period before",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@, %3$@ mehr als im Zeitraum davor (%4$@)"
+          }
+        }
+      }
+    },
+    "%@, %@, as many as the period before": {
+      "comment": "VoiceOver: site name, visits",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@, so viele wie im Zeitraum davor"
+          }
+        }
+      }
+    },
+    "%@, as of %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, Stand %2$@"
+          }
+        }
+      }
+    },
+    "%@, conversions on %@: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, Konversionen am %2$@: %3$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, conversions on %2$@: %3$@"
+          }
+        }
+      }
+    },
+    "%@, conversions today: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, Konversionen heute: %2$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, conversions today: %2$@"
+          }
+        }
+      }
+    },
+    "%@, visitors in 30 minutes: %@, as of %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, Besucher in 30 Minuten: %2$@, Stand %3$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, visitors in 30 minutes: %2$@, as of %3$@"
+          }
+        }
+      }
+    },
+    "%@, visitors in the last 30 minutes: %@, as of %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, Besucher in den letzten 30 Minuten: %2$@, Stand %3$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, visitors in the last 30 minutes: %2$@, as of %3$@"
+          }
+        }
+      }
+    },
+    "%@: %@ of %@ visits this month": {
+      "comment": "Target widget, VoiceOver: site name, visits so far, monthly target",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@ von %3$@ Besuchen in diesem Monat"
+          }
+        }
+      }
+    },
+    "%@: %@ revenue today, %@, %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: heute %2$@ Umsatz, %3$@, %4$@"
+          }
+        }
+      }
+    },
+    "%@: %@ visits today, %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: heute %2$@ Besuche, %3$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@: %2$@ visits today, %3$@"
+          }
+        }
+      }
+    },
+    "%@: open Qumara": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: Qumara öffnen"
+          }
+        }
+      }
+    },
+    "%lld sites": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Website"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Websites"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld site"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld sites"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld visits": {
+      "localizations": {
+        "de": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Besuch"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld Besuche"
+                }
+              }
+            }
+          }
+        },
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld visit"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld visits"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "1 Day": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Tag"
+          }
+        }
+      }
+    },
+    "1 Month": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Monat"
+          }
+        }
+      }
+    },
+    "1 Week": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Woche"
+          }
+        }
+      }
+    },
+    "A Matomo site's visits this month against its monthly target, with a forecast.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Besuche einer Matomo-Website in diesem Monat gegenüber ihrem Monatsziel, mit Prognose."
+          }
+        }
+      }
+    },
+    "All sites": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Websites"
+          }
+        }
+      }
+    },
+    "App Setting": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Einstellung"
+          }
+        }
+      }
+    },
+    "Baseline": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Basislinie"
+          }
+        }
+      }
+    },
+    "CACHED": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CACHE"
+          }
+        }
+      }
+    },
+    "Cached": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache"
+          }
+        }
+      }
+    },
+    "Choose a Matomo server and period to display, or follow your app settings.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle einen Matomo-Server und einen Zeitraum oder übernimm die Einstellungen der App."
+          }
+        }
+      }
+    },
+    "Choose a Matomo site to display, or leave unset to follow the active server.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle eine Matomo-Website oder lass das Feld leer, um dem aktiven Server zu folgen."
+          }
+        }
+      }
+    },
+    "Choose a Matomo site to open, or leave unset to open the overview.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle eine Matomo-Website oder lass das Feld leer, um die Übersicht zu öffnen."
+          }
+        }
+      }
+    },
+    "Conversions today": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konversionen heute"
+          }
+        }
+      }
+    },
+    "Conversions, %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konversionen, %@"
+          }
+        }
+      }
+    },
+    "DEMO": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEMO"
+          }
+        }
+      }
+    },
+    "Day": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tag"
+          }
+        }
+      }
+    },
+    "Demo data. %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demodaten. %@"
+          }
+        }
+      }
+    },
+    "FAVOURITES": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FAVORITEN"
+          }
+        }
+      }
+    },
+    "FAVOURITES · %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FAVORITEN · %@"
+          }
+        }
+      }
+    },
+    "Favourites": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favoriten"
+          }
+        }
+      }
+    },
+    "Fetches the latest numbers from your Matomo server for this widget.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Holt die neuesten Zahlen für dieses Widget von deinem Matomo-Server."
+          }
+        }
+      }
+    },
+    "Goals": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziele"
+          }
+        }
+      }
+    },
+    "Heading for about %@": {
+      "comment": "Target widget: the month will end below the target; the forecast, e.g. 8,900",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voraussichtlich etwa %@"
+          }
+        }
+      }
+    },
+    "Last 30 Days": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte 30 Tage"
+          }
+        }
+      }
+    },
+    "Last 7 Days": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte 7 Tage"
+          }
+        }
+      }
+    },
+    "Live Visitors": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Besucher"
+          }
+        }
+      }
+    },
+    "Live data is not available on this server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live-Daten sind auf diesem Server nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Metric": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kennzahl"
+          }
+        }
+      }
+    },
+    "Monthly Target": {
+      "comment": "Name of the target widget in the widget gallery",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monatsziel"
+          }
+        }
+      }
+    },
+    "No data yet. Open Qumara to refresh.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Daten. Öffne Qumara zum Aktualisieren."
+          }
+        }
+      }
+    },
+    "No favourites yet. Right-click a site in Qumara to add it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Favoriten. Füge sie in Qumara per Rechtsklick auf eine Website hinzu."
+          }
+        }
+      }
+    },
+    "No favourites yet. Touch and hold a site in Qumara to add it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Favoriten. Halte in Qumara eine Website gedrückt, um sie hinzuzufügen."
+          }
+        }
+      }
+    },
+    "No goals": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Ziele"
+          }
+        }
+      }
+    },
+    "No live data": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Live-Daten"
+          }
+        }
+      }
+    },
+    "No page views yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Seitenansichten"
+          }
+        }
+      }
+    },
+    "No sites available.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Websites verfügbar."
+          }
+        }
+      }
+    },
+    "No sites for this token. Open Qumara.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Websites für diesen Token. Öffne Qumara."
+          }
+        }
+      }
+    },
+    "No trend data": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Verlaufsdaten"
+          }
+        }
+      }
+    },
+    "OVERVIEW · %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ÜBERSICHT · %@"
+          }
+        }
+      }
+    },
+    "Offline, %@": {
+      "comment": "Top Sites widget: the server couldn't be reached; the time of the number",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline, %@"
+          }
+        }
+      }
+    },
+    "Older number. %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ältere Zahl. %@"
+          }
+        }
+      }
+    },
+    "Older number. %@: %@, as of %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ältere Zahl. %1$@: %2$@, Stand %3$@"
+          }
+        }
+      }
+    },
+    "On track for about %@": {
+      "comment": "Target widget: the month will end at or above the target; the forecast, e.g. 11,300",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf Kurs für etwa %@"
+          }
+        }
+      }
+    },
+    "Open": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnen"
+          }
+        }
+      }
+    },
+    "Open Site": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website öffnen"
+          }
+        }
+      }
+    },
+    "Opens a Matomo site's dashboard in Qumara.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnet das Dashboard einer Matomo-Website in Qumara."
+          }
+        }
+      }
+    },
+    "Overview": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Übersicht"
+          }
+        }
+      }
+    },
+    "Period": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeitraum"
+          }
+        }
+      }
+    },
+    "Ranked visits and trends for your top Matomo sites across 1 day, 1 week, 1 month, or the last 7 or 30 days.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuche und Trends deiner wichtigsten Matomo-Websites für 1 Tag, 1 Woche, 1 Monat oder die letzten 7 bzw. 30 Tage."
+          }
+        }
+      }
+    },
+    "Reached on the %@": {
+      "comment": "Target widget: the day of the month the target was reached, as an ordinal, e.g. 19th",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Am %@ erreicht"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualisieren"
+          }
+        }
+      }
+    },
+    "Refresh Widget": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widget aktualisieren"
+          }
+        }
+      }
+    },
+    "Revenue": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umsatz"
+          }
+        }
+      }
+    },
+    "Revenue today": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umsatz heute"
+          }
+        }
+      }
+    },
+    "Sample analytics data": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beispieldaten"
+          }
+        }
+      }
+    },
+    "Select Server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server wählen"
+          }
+        }
+      }
+    },
+    "Select Site": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website wählen"
+          }
+        }
+      }
+    },
+    "Server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server"
+          }
+        }
+      }
+    },
+    "Set a target in Qumara": {
+      "comment": "Target widget for a site without a monthly target",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lege in Qumara ein Monatsziel fest"
+          }
+        }
+      }
+    },
+    "Site": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website"
+          }
+        }
+      }
+    },
+    "Site %lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website %lld"
+          }
+        }
+      }
+    },
+    "Site KPI & Top Pages": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website-Kennzahlen & Top-Seiten"
+          }
+        }
+      }
+    },
+    "Site Visits": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website-Besuche"
+          }
+        }
+      }
+    },
+    "Sites": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Websites"
+          }
+        }
+      }
+    },
+    "TOP PAGES": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOP-SEITEN"
+          }
+        }
+      }
+    },
+    "TOP SITES": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TOP-WEBSITES"
+          }
+        }
+      }
+    },
+    "Target: %@ visits": {
+      "comment": "Target widget when the server doesn't give the month's visits: the monthly visits target",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monatsziel: %@ Besuche"
+          }
+        }
+      }
+    },
+    "Today's goal conversions, conversion rate, and revenue for a Matomo site.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heutige Ziel-Konversionen, Konversionsrate und Umsatz einer Matomo-Website."
+          }
+        }
+      }
+    },
+    "Today's visits, 7-day trend, and top pages for a Matomo site.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heutige Besuche, 7-Tage-Trend und die meistbesuchten Seiten einer Matomo-Website."
+          }
+        }
+      }
+    },
+    "Today's visits, day-over-day delta, and 7-day trend for a Matomo site.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heutige Besuche, Veränderung zum Vortag und 7-Tage-Trend einer Matomo-Website."
+          }
+        }
+      }
+    },
+    "Token missing. Open Qumara.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token fehlt. Öffne Qumara."
+          }
+        }
+      }
+    },
+    "Top Sites": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top-Websites"
+          }
+        }
+      }
+    },
+    "Top Sites, %@: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top-Websites, %1$@: %2$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Top Sites, %1$@: %2$@"
+          }
+        }
+      }
+    },
+    "Top Sites, %@: No sites available.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top-Websites, %@: Keine Websites verfügbar."
+          }
+        }
+      }
+    },
+    "Visitors in 30 min": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besucher in 30 Min."
+          }
+        }
+      }
+    },
+    "Visitors in the last 30 min": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besucher in den letzten 30 Min."
+          }
+        }
+      }
+    },
+    "Visitors of a Matomo site in the last 30 minutes, with the time of the number.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besucher einer Matomo-Website in den letzten 30 Minuten, mit der Uhrzeit der Zahl."
+          }
+        }
+      }
+    },
+    "Visits": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuche"
+          }
+        }
+      }
+    },
+    "Visits today": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuche heute"
+          }
+        }
+      }
+    },
+    "Widget": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widget"
+          }
+        }
+      }
+    },
+    "as of %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stand %@"
+          }
+        }
+      }
+    },
+    "from %@": {
+      "comment": "Top Sites widget, second line under a long change: the visits of the period before, e.g. from 1.2M",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ggü. %@"
+          }
+        }
+      }
+    },
+    "of %@ visits": {
+      "comment": "Target widget, under the month's visits: the monthly visits target, e.g. of 10,000 visits",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "von %@ Besuchen"
+          }
+        }
+      }
+    },
+    "today": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "heute"
+          }
+        }
+      }
+    },
+    "visit": {
+      "comment": "Top Sites widget, under a total of 1",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuch"
+          }
+        }
+      }
+    },
+    "visits": {
+      "comment": "Top Sites widget, under the total number of visits",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besuche"
+          }
+        }
+      }
+    },
+    "·": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "·"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

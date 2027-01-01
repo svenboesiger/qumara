@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help with connecting your server
+    url: https://qumara.com/support
+    about: Answers about tokens, addresses and sign-in

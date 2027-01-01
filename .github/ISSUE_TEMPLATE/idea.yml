@@ -1,0 +1,11 @@
+name: Idea
+description: Suggest something for Qumara
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to do?
+      description: Describe what you want to find out or get done. A picture of the report in Matomo helps, without private data.
+    validations:
+      required: true

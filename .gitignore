@@ -1,0 +1,16 @@
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+.DS_Store
+.superpowers/
+
+# Made by scripts/screenshots.sh
+docs/app-store/
+
+# Never commit keys or signing files
+*.p8
+*.p12
+*.mobileprovision
+.env

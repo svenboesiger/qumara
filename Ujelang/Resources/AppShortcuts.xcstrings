@@ -1,0 +1,148 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Get visits in ${applicationName}": {
+      "localizations": {
+        "de": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Besuche in ${applicationName} abrufen",
+              "Wie viele Besuche in ${applicationName}",
+              "Besuche auf ${site} in ${applicationName} abrufen",
+              "Wie viele Besuche hatte ${site} in ${applicationName}"
+            ]
+          }
+        },
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Get visits in ${applicationName}",
+              "How many visits in ${applicationName}",
+              "Get visits to ${site} in ${applicationName}",
+              "How many visits did ${site} have in ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Live visitors in ${applicationName}": {
+      "localizations": {
+        "de": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Live-Besucher in ${applicationName}",
+              "Wie viele Leute sind gerade auf ${site} in ${applicationName}",
+              "Live-Besucher von ${site} in ${applicationName}"
+            ]
+          }
+        },
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Live visitors in ${applicationName}",
+              "How many people are on ${site} right now in ${applicationName}",
+              "Live visitors of ${site} in ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Make a report in ${applicationName}": {
+      "localizations": {
+        "de": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Bericht in ${applicationName} erstellen",
+              "Bericht für ${site} in ${applicationName} erstellen"
+            ]
+          }
+        },
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Make a report in ${applicationName}",
+              "Make a report for ${site} in ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Open a site in ${applicationName}": {
+      "localizations": {
+        "de": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Website in ${applicationName} öffnen",
+              "${site} in ${applicationName} öffnen"
+            ]
+          }
+        },
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Open a site in ${applicationName}",
+              "Open ${site} in ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Summarise a site in ${applicationName}": {
+      "localizations": {
+        "de": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Website in ${applicationName} zusammenfassen",
+              "Fasse eine Website in ${applicationName} zusammen",
+              "${site} in ${applicationName} zusammenfassen",
+              "Fasse ${site} in ${applicationName} zusammen"
+            ]
+          }
+        },
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Summarise a site in ${applicationName}",
+              "Summarize a site in ${applicationName}",
+              "Summarise ${site} in ${applicationName}",
+              "Summarize ${site} in ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Top pages in ${applicationName}": {
+      "localizations": {
+        "de": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Top-Seiten in ${applicationName}",
+              "Top-Seiten von ${site} in ${applicationName}"
+            ]
+          }
+        },
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Top pages in ${applicationName}",
+              "Top pages of ${site} in ${applicationName}"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

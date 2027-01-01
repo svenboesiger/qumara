@@ -1,0 +1,38 @@
+name: Something doesn't work
+description: Report a bug in Qumara
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Please don't post your Matomo token, private server addresses or visitor data.** Report security problems privately on the Security tab."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Add the steps that lead to it, if you know them.
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Qumara version
+      placeholder: "1.3"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and system version
+      placeholder: iPhone 17, iOS 26.5
+    validations:
+      required: true
+  - type: input
+    id: matomo
+    attributes:
+      label: Matomo version, self-hosted or cloud
+      placeholder: 5.x, self-hosted
+  - type: dropdown
+    id: demo
+    attributes:
+      label: Does it also happen in Demo Mode?
+      options: ["Yes", "No", "I didn't try"]
