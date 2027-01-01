@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Makes the country outlines the visitor map draws: Sources/UjelangCore/Resources/world-110m.json.
+"""Makes the country outlines the visitor map draws: Sources/QumaraCore/Resources/world-110m.json.
 
     python3 -I scripts/make-world-map.py <ne_110m_admin_0_countries.geojson> [output.json]
 
@@ -25,7 +25,7 @@ import sys
 
 DEFAULT_OUTPUT = os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-    "Sources", "UjelangCore", "Resources", "world-110m.json",
+    "Sources", "QumaraCore", "Resources", "world-110m.json",
 )
 MAX_BYTES = 150_000
 CODE = re.compile(r"^[A-Z]{2}$")

@@ -1,6 +1,6 @@
 import AppIntents
 import Foundation
-import UjelangCore
+import QumaraCore
 
 /// Widget-level period selector allowing users to follow the app's Settings default or override per widget.
 enum TopSitesPeriodAppEnum: String, AppEnum, Sendable {

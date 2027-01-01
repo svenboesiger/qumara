@@ -1,5 +1,5 @@
 import SwiftUI
-import UjelangCore
+import QumaraCore
 import WidgetKit
 
 @main
@@ -14,7 +14,7 @@ struct QumaraWatchApp: App {
         link.start()
         _link = State(initialValue: link)
         _model = State(initialValue: WatchModel(
-            servers: { link.servers }, preferences: SitePreferencesStore(containerURL: UjelangIdentifiers.sharedContainerURL()),
+            servers: { link.servers }, preferences: SitePreferencesStore(containerURL: QumaraIdentifiers.sharedContainerURL()),
             loader: { WidgetDataLoader.shared(freshnessWindow: $0) }
         ))
     }

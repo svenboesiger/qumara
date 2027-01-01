@@ -5,7 +5,7 @@
 - A Mac with a current Xcode, including the iOS and watchOS components. The iOS app contains the Watch app.
 - For the app tests, the iOS 26.5 simulator (Xcode → Settings → Components). The snapshot images were recorded on it.
 - About 160 MB for the download, mostly snapshot images.
-- [XcodeGen](https://github.com/yonaskolb/XcodeGen). `project.yml` is the source of `Ujelang.xcodeproj`: change settings there and run `xcodegen generate`. XcodeGen writes the name of your download folder into `project.pbxproj`; if that is the only change, leave it out of your commit.
+- [XcodeGen](https://github.com/yonaskolb/XcodeGen). `project.yml` is the source of `Qumara.xcodeproj`: change settings there and run `xcodegen generate`. XcodeGen writes the name of your download folder into `project.pbxproj`; if that is the only change, leave it out of your commit.
 
 For the simulator you need no Apple developer account. If Xcode asks for a team, use the signing options of `scripts/test.sh`.
 
@@ -14,7 +14,7 @@ For the simulator you need no Apple developer account. If Xcode asks for a team,
 The bundle identifiers and the team belong to the published app, so you need your own:
 
 1. In `project.yml`, set `DEVELOPMENT_TEAM` to your team and replace `com.mejatto.ujelang` with an identifier of yours, everywhere it appears.
-2. Replace the same identifier in `Sources/UjelangCore/Configuration/UjelangIdentifiers.swift` and in the `*-Mac.entitlements` files.
+2. Replace the same identifier in `Sources/QumaraCore/Configuration/QumaraIdentifiers.swift` and in the `*-Mac.entitlements` files.
 3. Run `xcodegen generate`.
 
 App Groups and iCloud sync may need a paid Apple developer account. Please keep these changes out of pull requests.
@@ -23,14 +23,14 @@ App Groups and iCloud sync may need a paid Apple developer account. Please keep 
 
 | Folder | What is in it |
 |---|---|
-| `Sources/UjelangCore` | Models, Matomo requests, cache, Keychain, alerts, sync, demo data. No screens. |
-| `Sources/UjelangDesign` | Colours, type and shared styles |
-| `Ujelang` | The app for iPhone and iPad; it also builds for the Mac with Mac Catalyst, which is not released |
-| `UjelangWidget` | Widgets and the Control Center button |
+| `Sources/QumaraCore` | Models, Matomo requests, cache, Keychain, alerts, sync, demo data. No screens. |
+| `Sources/QumaraDesign` | Colours, type and shared styles |
+| `Qumara` | The app for iPhone and iPad; it also builds for the Mac with Mac Catalyst, which is not released |
+| `QumaraWidget` | Widgets and the Control Center button |
 | `QumaraWatch`, `QumaraWatchWidget` | Watch app and complications |
 | `Shared/Intents` | App Intents used by the app and the widgets |
-| `Tests/UjelangCoreTests` | Tests of the core |
-| `UjelangTests` | Tests of the app, with snapshot images |
+| `Tests/QumaraCoreTests` | Tests of the core |
+| `QumaraTests` | Tests of the app, with snapshot images |
 
 Notes such as "M5.4" in comments refer to internal plans that are not in this repository.
 
@@ -46,7 +46,7 @@ scripts/test.sh          # all of it
 
 Tests use made-up answers and never contact a server.
 
-The snapshot tests compare screens with the images in `UjelangTests/__Snapshots__`. These were recorded on an iPhone 17 Pro and an iPad Pro 13-inch (M5) simulator with iOS 26.5; on others they can fail without a fault in your code. To record them again, set `UJELANG_RECORD_SNAPSHOTS=1` in the scheme's test environment. Please add only images your change affects.
+The snapshot tests compare screens with the images in `QumaraTests/__Snapshots__`. These were recorded on an iPhone 17 Pro and an iPad Pro 13-inch (M5) simulator with iOS 26.5; on others they can fail without a fault in your code. To record them again, set `QUMARA_RECORD_SNAPSHOTS=1` in the scheme's test environment. Please add only images your change affects.
 
 ## How Qumara talks to Matomo
 

@@ -28,12 +28,12 @@ Reading the code is the best way to check these claims. Good places to start:
 
 | Claim | Where to look |
 |---|---|
-| Your token is stored in the Keychain | [`Security/TokenStore.swift`](Sources/UjelangCore/Security/TokenStore.swift) |
-| Your token is sent only to your server, and how | [`Networking/`](Sources/UjelangCore/Networking) |
-| Plain HTTP works only for local and Tailscale addresses, and only if you allow it | [`Security/HostSecurityPolicy.swift`](Sources/UjelangCore/Security/HostSecurityPolicy.swift) |
-| Tokens are removed from errors and diagnostics | [`Security/TokenRedactor.swift`](Sources/UjelangCore/Security/TokenRedactor.swift) |
-| Alerts are checked on the device, without a push server | [`Alerts/`](Sources/UjelangCore/Alerts) |
-| iCloud sync is off by default, and what it syncs | [`Sync/`](Sources/UjelangCore/Sync) |
+| Your token is stored in the Keychain | [`Security/TokenStore.swift`](Sources/QumaraCore/Security/TokenStore.swift) |
+| Your token is sent only to your server, and how | [`Networking/`](Sources/QumaraCore/Networking) |
+| Plain HTTP works only for local and Tailscale addresses, and only if you allow it | [`Security/HostSecurityPolicy.swift`](Sources/QumaraCore/Security/HostSecurityPolicy.swift) |
+| Tokens are removed from errors and diagnostics | [`Security/TokenRedactor.swift`](Sources/QumaraCore/Security/TokenRedactor.swift) |
+| Alerts are checked on the device, without a push server | [`Alerts/`](Sources/QumaraCore/Alerts) |
+| iCloud sync is off by default, and what it syncs | [`Sync/`](Sources/QumaraCore/Sync) |
 
 The app has no third-party libraries. One library, for snapshot tests, is used by the tests only.
 
@@ -43,12 +43,12 @@ You need a Mac with Xcode and [XcodeGen](https://github.com/yonaskolb/XcodeGen).
 
 ```bash
 xcodegen generate
-open Ujelang.xcodeproj
+open Qumara.xcodeproj
 ```
 
-Choose the scheme `Ujelang` and an iPhone simulator, run, and tap **Try Demo Mode**. To run it on your own device, see [docs/development.md](docs/development.md), which also covers the tests and the structure of the code.
+Choose the scheme `Qumara` and an iPhone simulator, run, and tap **Try Demo Mode**. To run it on your own device, see [docs/development.md](docs/development.md), which also covers the tests and the structure of the code.
 
-"Ujelang" is the code name of the app. You will see it in targets, folders and identifiers.
+The identifiers still start with `com.mejatto.ujelang`. "Ujelang" was the code name of the app, and the identifiers of a published app can't change.
 
 ## Help out
 

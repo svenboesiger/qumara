@@ -1,6 +1,6 @@
 import AppIntents
 import Foundation
-import UjelangCore
+import QumaraCore
 import WidgetKit
 
 /// Refresh button on the small and medium widgets (M5.2). WidgetKit runs `perform()` and reloads the

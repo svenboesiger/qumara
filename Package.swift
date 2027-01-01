@@ -3,7 +3,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "UjelangCore",
+    name: "QumaraCore",
     defaultLocalization: "en",
     platforms: [
         .iOS(.v17),
@@ -12,26 +12,26 @@ let package = Package(
     ],
     products: [
         .library(
-            name: "UjelangCore",
-            targets: ["UjelangCore"]
+            name: "QumaraCore",
+            targets: ["QumaraCore"]
         ),
         .library(
-            name: "UjelangDesign",
-            targets: ["UjelangDesign"]
+            name: "QumaraDesign",
+            targets: ["QumaraDesign"]
         ),
     ],
     targets: [
         .target(
-            name: "UjelangCore",
+            name: "QumaraCore",
             resources: [.process("Resources")]
         ),
         .target(
-            name: "UjelangDesign",
-            dependencies: ["UjelangCore"]
+            name: "QumaraDesign",
+            dependencies: ["QumaraCore"]
         ),
         .testTarget(
-            name: "UjelangCoreTests",
-            dependencies: ["UjelangCore", "UjelangDesign"],
+            name: "QumaraCoreTests",
+            dependencies: ["QumaraCore", "QumaraDesign"],
             resources: [.copy("Fixtures")]
         ),
     ]

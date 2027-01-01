@@ -1,6 +1,6 @@
 import Foundation
 import Observation
-import UjelangCore
+import QumaraCore
 import WatchConnectivity
 import WidgetKit
 
@@ -23,7 +23,7 @@ final class WatchPhoneLink: NSObject {
     @ObservationIgnored private var question = WatchSyncQuestion()
 
     override init() {
-        let containerURL = UjelangIdentifiers.sharedContainerURL()
+        let containerURL = QumaraIdentifiers.sharedContainerURL()
         receiver = WatchSyncReceiver(
             registry: ProfileRegistry(containerURL: containerURL),
             tokenStore: KeychainTokenStore.watch(containerURL: containerURL),

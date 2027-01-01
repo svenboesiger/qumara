@@ -1,6 +1,6 @@
 import SwiftUI
-import UjelangCore
-import UjelangDesign
+import QumaraCore
+import QumaraDesign
 
 /// One site: today's visits with the change and the last 7 days, page views, and visitors in the last 30 minutes. Counts
 /// only, nothing about a visitor.

@@ -13,7 +13,7 @@ cd "$(dirname "$0")/.."
 SIMULATOR="${SIMULATOR:-iPhone 17 Pro}"
 SIMULATOR_IPAD="${SIMULATOR_IPAD:-iPad Pro 13-inch (M5)}"
 IOS_VERSION="${IOS_VERSION:-26.5}" # as in scripts/test.sh; without it xcodebuild looks for the newest iOS
-APP=".build/DerivedData/Build/Products/Debug-iphonesimulator/Ujelang.app"
+APP=".build/DerivedData/Build/Products/Debug-iphonesimulator/Qumara.app"
 GERMAN="$APP/de.lproj/Localizable.strings"
 BACKUP=".build/Localizable-de.strings.backup"
 
@@ -32,9 +32,9 @@ done
 xcode() { # action, simulator model, further arguments
   local action="$1" model="$2"
   shift 2
-  TEST_RUNNER_UJELANG_GENERATE_SCREENSHOTS=1 xcodebuild "$action" \
-    -project Ujelang.xcodeproj \
-    -scheme Ujelang \
+  TEST_RUNNER_QUMARA_GENERATE_SCREENSHOTS=1 xcodebuild "$action" \
+    -project Qumara.xcodeproj \
+    -scheme Qumara \
     -destination "platform=iOS Simulator,name=Qumara Tests ($model),OS=$IOS_VERSION" \
     -derivedDataPath .build/DerivedData \
     "$@" CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM=
@@ -47,7 +47,7 @@ sign() { codesign --force --sign - --preserve-metadata=identifier,entitlements,f
 add_widget_texts() {
   cp "$GERMAN" "$BACKUP"
   trap restore_texts EXIT
-  python3 -I - "$GERMAN" "$APP/PlugIns/UjelangWidget.appex/de.lproj/Localizable.strings" <<'PY'
+  python3 -I - "$GERMAN" "$APP/PlugIns/QumaraWidget.appex/de.lproj/Localizable.strings" <<'PY'
 import plistlib, sys
 app, widget = (plistlib.load(open(path, "rb")) for path in sys.argv[1:])
 plistlib.dump({**widget, **app}, open(sys.argv[1], "wb"), fmt=plistlib.FMT_BINARY)
@@ -72,6 +72,6 @@ for language in ${LANGUAGES:-en de}; do
   for model in "${MODELS[@]}"; do
     xcode test-without-building "$model" \
       -testLanguage "$language" -testRegion "$region" \
-      -only-testing:UjelangTests/AppStoreScreenshotGeneratorTests
+      -only-testing:QumaraTests/AppStoreScreenshotGeneratorTests
   done
 done

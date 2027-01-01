@@ -1,6 +1,6 @@
 import SwiftUI
-import UjelangCore
-import UjelangDesign
+import QumaraCore
+import QumaraDesign
 
 /// The first screen: today's visits of the favourites, then of the busiest other sites of the active server.
 struct WatchSitesView: View {

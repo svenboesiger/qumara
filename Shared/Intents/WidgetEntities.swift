@@ -1,6 +1,6 @@
 import AppIntents
 import Foundation
-import UjelangCore
+import QumaraCore
 
 /// Selectable Matomo site entity (`"<profileUUID>:<siteID>"`) for single-site widget configuration.
 struct SiteWidgetEntity: AppEntity, Sendable, Hashable {
@@ -43,7 +43,7 @@ struct SiteWidgetEntityQuery: EntityQuery, Sendable {
         if !missing.isEmpty {
             // A pinned site missing from the cache (cleared cache, cache schema bump) keeps its widget
             // configured as long as its profile still exists; the timeline fills in the real name.
-            let profiles = ProfileRegistry(containerURL: UjelangIdentifiers.sharedContainerURL()).load().profiles
+            let profiles = ProfileRegistry(containerURL: QumaraIdentifiers.sharedContainerURL()).load().profiles
             for identifier in missing {
                 if let entity = Self.synthesizedEntity(for: identifier, profiles: profiles) {
                     byID[identifier] = entity
@@ -77,7 +77,7 @@ struct SiteWidgetEntityQuery: EntityQuery, Sendable {
     }
 
     private func loadAllEntities() -> [SiteWidgetEntity] {
-        let containerURL = UjelangIdentifiers.sharedContainerURL()
+        let containerURL = QumaraIdentifiers.sharedContainerURL()
         let registry = ProfileRegistry(containerURL: containerURL)
         let cache = SnapshotCache(containerURL: containerURL)
         let state = registry.load()
@@ -174,7 +174,7 @@ struct ProfileWidgetEntityQuery: EntityQuery, Sendable {
     }
 
     private func loadAllEntities() -> [ProfileWidgetEntity] {
-        let containerURL = UjelangIdentifiers.sharedContainerURL()
+        let containerURL = QumaraIdentifiers.sharedContainerURL()
         let state = ProfileRegistry(containerURL: containerURL).load()
 
         var entities = state.profiles.map(ProfileWidgetEntity.init(profile:))

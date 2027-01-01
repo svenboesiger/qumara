@@ -1,6 +1,6 @@
-name: Ujelang
+name: Qumara
 packages:
-  UjelangCore:
+  QumaraCore:
     path: .
   SnapshotTesting:
     url: https://github.com/pointfreeco/swift-snapshot-testing
@@ -22,11 +22,11 @@ settings:
     CODE_SIGN_STYLE: Automatic
     ENABLE_USER_SCRIPT_SANDBOXING: YES
 schemes:
-  Ujelang:
+  Qumara:
     build:
       targets:
-        Ujelang: all
-        UjelangWidget: all
+        Qumara: all
+        QumaraWidget: all
     run:
       config: Debug
     test:
@@ -37,7 +37,7 @@ schemes:
       language: en
       region: US
       targets:
-        - UjelangTests
+        - QumaraTests
     archive:
       config: Release
   QumaraWatch:
@@ -50,28 +50,28 @@ schemes:
     archive:
       config: Release
 targets:
-  Ujelang:
+  Qumara:
     type: application
     platform: iOS
     deploymentTarget: "17.0"
     sources:
-      - path: Ujelang
+      - path: Qumara
         excludes:
           - Resources/Info.plist
           - Resources/Entitlements
       # App intents shared with the widget extension (Siri, Shortcuts, interactive widgets).
       - path: Shared/Intents
     dependencies:
-      - package: UjelangCore
-        product: UjelangCore
-      - package: UjelangCore
-        product: UjelangDesign
-      - target: UjelangWidget
+      - package: QumaraCore
+        product: QumaraCore
+      - package: QumaraCore
+        product: QumaraDesign
+      - target: QumaraWidget
       # Part of the iOS app only: a Mac app can't carry a Watch app.
       - target: QumaraWatch
         platformFilter: iOS
     info:
-      path: Ujelang/Resources/Info.plist
+      path: Qumara/Resources/Info.plist
       properties:
         CFBundleDisplayName: Qumara
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
@@ -108,7 +108,7 @@ targets:
               NSIncludesSubdomains: true
               NSExceptionAllowsInsecureHTTPLoads: true
     entitlements:
-      path: Ujelang/Resources/Entitlements/Ujelang.entitlements
+      path: Qumara/Resources/Entitlements/Qumara.entitlements
       properties:
         # "Sync servers with iCloud"; the Mac's own file has it, too.
         com.apple.developer.ubiquity-kvstore-identifier: $(TeamIdentifierPrefix)com.mejatto.ujelang
@@ -124,12 +124,12 @@ targets:
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         GENERATE_INFOPLIST_FILE: NO
         SWIFT_EMIT_LOC_STRINGS: YES
-        CODE_SIGN_ENTITLEMENTS: Ujelang/Resources/Entitlements/Ujelang.entitlements
+        CODE_SIGN_ENTITLEMENTS: Qumara/Resources/Entitlements/Qumara.entitlements
         # Mac Catalyst: the same bundle ID (one App Store record), with entitlements of its own.
         SUPPORTS_MACCATALYST: YES
         DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
         MACOSX_DEPLOYMENT_TARGET: "14.0"
-        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Ujelang/Resources/Entitlements/Ujelang-Mac.entitlements
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Qumara/Resources/Entitlements/Qumara-Mac.entitlements
         # Only the Mac needs the category in its Info.plist; Xcode adds it to a copy of the shared one.
         "GENERATE_INFOPLIST_FILE[sdk=macosx*]": YES
         "INFOPLIST_KEY_LSApplicationCategoryType[sdk=macosx*]": public.app-category.developer-tools
@@ -137,22 +137,22 @@ targets:
         Release:
           DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
           STRIP_INSTALLED_PRODUCT: YES
-  UjelangWidget:
+  QumaraWidget:
     type: app-extension
     platform: iOS
     deploymentTarget: "17.0"
     sources:
-      - path: UjelangWidget
+      - path: QumaraWidget
         excludes:
           - Resources/Info.plist
       - path: Shared/Intents
     dependencies:
-      - package: UjelangCore
-        product: UjelangCore
-      - package: UjelangCore
-        product: UjelangDesign
+      - package: QumaraCore
+        product: QumaraCore
+      - package: QumaraCore
+        product: QumaraDesign
     info:
-      path: UjelangWidget/Resources/Info.plist
+      path: QumaraWidget/Resources/Info.plist
       properties:
         CFBundleDisplayName: Qumara
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
@@ -170,7 +170,7 @@ targets:
               NSIncludesSubdomains: true
               NSExceptionAllowsInsecureHTTPLoads: true
     entitlements:
-      path: Ujelang/Resources/Entitlements/UjelangWidget.entitlements
+      path: Qumara/Resources/Entitlements/QumaraWidget.entitlements
       properties:
         com.apple.security.application-groups:
           - group.com.mejatto.ujelang
@@ -183,12 +183,12 @@ targets:
         GENERATE_INFOPLIST_FILE: NO
         SKIP_INSTALL: YES
         SWIFT_EMIT_LOC_STRINGS: YES
-        CODE_SIGN_ENTITLEMENTS: Ujelang/Resources/Entitlements/UjelangWidget.entitlements
+        CODE_SIGN_ENTITLEMENTS: Qumara/Resources/Entitlements/QumaraWidget.entitlements
         # Mac Catalyst: the same bundle ID (one App Store record), with entitlements of its own.
         SUPPORTS_MACCATALYST: YES
         DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
         MACOSX_DEPLOYMENT_TARGET: "14.0"
-        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Ujelang/Resources/Entitlements/UjelangWidget-Mac.entitlements
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Qumara/Resources/Entitlements/QumaraWidget-Mac.entitlements
       configs:
         Release:
           DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
@@ -203,12 +203,12 @@ targets:
           - Resources/Info.plist
           - Resources/*.entitlements
       # The sparkline and the wording of a number's time, as in the widgets.
-      - path: UjelangWidget/Views/WidgetComponents.swift
+      - path: QumaraWidget/Views/WidgetComponents.swift
     dependencies:
-      - package: UjelangCore
-        product: UjelangCore
-      - package: UjelangCore
-        product: UjelangDesign
+      - package: QumaraCore
+        product: QumaraCore
+      - package: QumaraCore
+        product: QumaraDesign
       - target: QumaraWatchWidget
     info:
       path: QumaraWatch/Resources/Info.plist
@@ -231,7 +231,7 @@ targets:
     entitlements:
       path: QumaraWatch/Resources/QumaraWatch.entitlements
       properties:
-        # The Watch's own, not the iPhone's (UjelangIdentifiers).
+        # The Watch's own, not the iPhone's (QumaraIdentifiers).
         com.apple.security.application-groups:
           - group.com.mejatto.ujelang.watch
         keychain-access-groups:
@@ -259,15 +259,15 @@ targets:
           - Resources/Info.plist
           - Resources/*.entitlements
       # The iPhone widget's own view and configuration, and only what they need.
-      - path: UjelangWidget/Views/SiteKPIWidgetView.swift
-      - path: UjelangWidget/Views/WidgetComponents.swift
+      - path: QumaraWidget/Views/SiteKPIWidgetView.swift
+      - path: QumaraWidget/Views/WidgetComponents.swift
       - path: Shared/Intents/WidgetEntities.swift
       - path: Shared/Intents/WidgetIntents.swift
     dependencies:
-      - package: UjelangCore
-        product: UjelangCore
-      - package: UjelangCore
-        product: UjelangDesign
+      - package: QumaraCore
+        product: QumaraCore
+      - package: QumaraCore
+        product: QumaraDesign
     info:
       path: QumaraWatchWidget/Resources/Info.plist
       properties:
@@ -289,7 +289,7 @@ targets:
     entitlements:
       path: QumaraWatchWidget/Resources/QumaraWatchWidget.entitlements
       properties:
-        # The Watch's own, not the iPhone's (UjelangIdentifiers).
+        # The Watch's own, not the iPhone's (QumaraIdentifiers).
         com.apple.security.application-groups:
           - group.com.mejatto.ujelang.watch
         keychain-access-groups:
@@ -306,26 +306,26 @@ targets:
         Release:
           DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
           STRIP_INSTALLED_PRODUCT: YES
-  UjelangTests:
+  QumaraTests:
     type: bundle.unit-test
     platform: iOS
     deploymentTarget: "17.0"
     sources:
-      - path: UjelangTests
+      - path: QumaraTests
         excludes:
           - __Snapshots__
-      - path: UjelangWidget/Views
+      - path: QumaraWidget/Views
       # The Watch app's screens and their loading, for snapshots and tests: everything but the app and WatchConnectivity.
       - path: QumaraWatch/WatchModel.swift
       - path: QumaraWatch/WatchComponents.swift
       - path: QumaraWatch/WatchSitesView.swift
       - path: QumaraWatch/WatchSiteView.swift
     dependencies:
-      - target: Ujelang
-      - package: UjelangCore
-        product: UjelangCore
-      - package: UjelangCore
-        product: UjelangDesign
+      - target: Qumara
+      - package: QumaraCore
+        product: QumaraCore
+      - package: QumaraCore
+        product: QumaraDesign
       - package: SnapshotTesting
         product: SnapshotTesting
     settings:
@@ -334,4 +334,4 @@ targets:
         TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: YES
         BUNDLE_LOADER: "$(TEST_HOST)"
-        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Ujelang.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Ujelang"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Qumara.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Qumara"

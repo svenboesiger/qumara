@@ -1,6 +1,6 @@
 import Foundation
 import Observation
-import UjelangCore
+import QumaraCore
 
 /// A site's screen.
 struct WatchSiteRoute: Hashable, Sendable {

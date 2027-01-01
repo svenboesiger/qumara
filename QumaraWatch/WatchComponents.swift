@@ -1,6 +1,6 @@
 import SwiftUI
-import UjelangCore
-import UjelangDesign
+import QumaraCore
+import QumaraDesign
 
 extension WatchProblem {
     var message: String {

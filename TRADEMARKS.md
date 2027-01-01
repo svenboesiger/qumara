@@ -2,8 +2,8 @@
 
 The licence of this repository covers the code. It does not cover the name **Qumara**, the app icon, or the Qumara brand image:
 
-- `Ujelang/Resources/Assets.xcassets/AppIcon.appiconset/`
-- `Ujelang/Resources/Assets.xcassets/BrandIcon.imageset/`
+- `Qumara/Resources/Assets.xcassets/AppIcon.appiconset/`
+- `Qumara/Resources/Assets.xcassets/BrandIcon.imageset/`
 - `QumaraWatch/Resources/Assets.xcassets/AppIcon.appiconset/`
 
 © 2026 Sven Boesiger. All rights reserved for these images.

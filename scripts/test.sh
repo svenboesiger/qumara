@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Runs the local test pass for Qumara (code name Ujelang). Tests run only on this Mac;
+# Runs the local test pass for Qumara. Tests run only on this Mac;
 # there is no GitHub workflow for the app.
 #
 #   scripts/test.sh          core + app (English pass, then German snapshot pass, then both for the iPad layout) + mac + watch
-#   scripts/test.sh core     only `swift test` (UjelangCore, UjelangDesign)
+#   scripts/test.sh core     only `swift test` (QumaraCore, QumaraDesign)
 #   scripts/test.sh app      only xcodegen + the xcodebuild passes
 #   scripts/test.sh mac      only xcodegen + a build of the Mac version (Mac Catalyst), unsigned, without tests
 #   scripts/test.sh watch    only xcodegen + two builds of the Watch app and its complications, for the simulator and for
@@ -97,8 +97,8 @@ run_xcodebuild() { # result name, simulator UDID, log name, xcodebuild arguments
   shift 3
   echo "==> xcodebuild test: $name"
   if xcodebuild test \
-      -project Ujelang.xcodeproj \
-      -scheme Ujelang \
+      -project Qumara.xcodeproj \
+      -scheme Qumara \
       -destination "platform=iOS Simulator,id=$udid" \
       -derivedDataPath "$DERIVED_DATA" \
       "$@" \
@@ -123,49 +123,49 @@ run_app() {
   fi
 
   run_xcodebuild "app tests (en)" "$udid" app \
-    -skip-testing:UjelangTests/AppStoreScreenshotGeneratorTests \
-    -skip-testing:UjelangTests/IPadLayoutTests
+    -skip-testing:QumaraTests/AppStoreScreenshotGeneratorTests \
+    -skip-testing:QumaraTests/IPadLayoutTests
 
   # The German snapshots need the whole test process in German; the English pass skips them.
   run_xcodebuild "app tests (de)" "$udid" app-de \
     -testLanguage de -testRegion CH \
-    -only-testing:UjelangTests/SnapshotTests/testOverviewViewDemoModeGerman \
-    -only-testing:UjelangTests/SnapshotTests/testWelcomeViewGerman \
-    -only-testing:UjelangTests/SnapshotTests/testAlertsWeeklySummaryGerman \
-    -only-testing:UjelangTests/SnapshotTests/testAlertsNewKindsGerman \
-    -only-testing:UjelangTests/SnapshotTests/testDashboardCardsGerman \
-    -only-testing:UjelangTests/SnapshotTests/testVisitorLogGerman \
-    -only-testing:UjelangTests/SnapshotTests/testPageDetailDemoGerman \
-    -only-testing:UjelangTests/SnapshotTests/testBestTimesDemoGerman \
-    -only-testing:UjelangTests/SnapshotTests/testPageSpeedDemoGerman \
-    -only-testing:UjelangTests/SnapshotTests/testVisitorMapDemoGerman \
-    -only-testing:UjelangTests/SnapshotTests/testWallDisplayDemoGerman \
-    -only-testing:UjelangTests/SnapshotTests/testWallSetupSheetGerman \
-    -only-testing:UjelangTests/SnapshotTests/testCampaignLinkBuilderGerman \
-    -only-testing:UjelangTests/SnapshotTests/testCampaignReportDemoGerman \
-    -only-testing:UjelangTests/SnapshotTests/testSummaryCardDemoGerman \
-    -only-testing:UjelangTests/SnapshotTests/testTargetCardDemoGerman \
-    -only-testing:UjelangTests/SnapshotTests/testReportPagesDemoGerman \
-    -only-testing:UjelangTests/SnapshotTests/testReportPagesFullGerman \
-    -only-testing:UjelangTests/SnapshotTests/testBreakdownShareCardGerman \
-    -only-testing:UjelangTests/SnapshotTests/testYearInReviewGerman \
-    -only-testing:UjelangTests/SnapshotTests/testSettingsViewGerman \
-    -only-testing:UjelangTests/SnapshotTests/testFavouritesAndGroupsGerman \
-    -only-testing:UjelangTests/SnapshotTests/testWidgetsGerman \
-    -only-testing:UjelangTests/WatchSnapshotTests/testWatchScreensGerman \
-    -only-testing:UjelangTests/WatchSnapshotTests/testWatchComplicationsGerman \
-    -only-testing:UjelangTests/MacTests/testAlertsScreenOnTheMacGerman \
-    -only-testing:UjelangTests/FoldLayoutTests/testDuoLayoutGerman
+    -only-testing:QumaraTests/SnapshotTests/testOverviewViewDemoModeGerman \
+    -only-testing:QumaraTests/SnapshotTests/testWelcomeViewGerman \
+    -only-testing:QumaraTests/SnapshotTests/testAlertsWeeklySummaryGerman \
+    -only-testing:QumaraTests/SnapshotTests/testAlertsNewKindsGerman \
+    -only-testing:QumaraTests/SnapshotTests/testDashboardCardsGerman \
+    -only-testing:QumaraTests/SnapshotTests/testVisitorLogGerman \
+    -only-testing:QumaraTests/SnapshotTests/testPageDetailDemoGerman \
+    -only-testing:QumaraTests/SnapshotTests/testBestTimesDemoGerman \
+    -only-testing:QumaraTests/SnapshotTests/testPageSpeedDemoGerman \
+    -only-testing:QumaraTests/SnapshotTests/testVisitorMapDemoGerman \
+    -only-testing:QumaraTests/SnapshotTests/testWallDisplayDemoGerman \
+    -only-testing:QumaraTests/SnapshotTests/testWallSetupSheetGerman \
+    -only-testing:QumaraTests/SnapshotTests/testCampaignLinkBuilderGerman \
+    -only-testing:QumaraTests/SnapshotTests/testCampaignReportDemoGerman \
+    -only-testing:QumaraTests/SnapshotTests/testSummaryCardDemoGerman \
+    -only-testing:QumaraTests/SnapshotTests/testTargetCardDemoGerman \
+    -only-testing:QumaraTests/SnapshotTests/testReportPagesDemoGerman \
+    -only-testing:QumaraTests/SnapshotTests/testReportPagesFullGerman \
+    -only-testing:QumaraTests/SnapshotTests/testBreakdownShareCardGerman \
+    -only-testing:QumaraTests/SnapshotTests/testYearInReviewGerman \
+    -only-testing:QumaraTests/SnapshotTests/testSettingsViewGerman \
+    -only-testing:QumaraTests/SnapshotTests/testFavouritesAndGroupsGerman \
+    -only-testing:QumaraTests/SnapshotTests/testWidgetsGerman \
+    -only-testing:QumaraTests/WatchSnapshotTests/testWatchScreensGerman \
+    -only-testing:QumaraTests/WatchSnapshotTests/testWatchComplicationsGerman \
+    -only-testing:QumaraTests/MacTests/testAlertsScreenOnTheMacGerman \
+    -only-testing:QumaraTests/FoldLayoutTests/testDuoLayoutGerman
 
   if ! ipad_udid=$(test_simulator_udid "$SIMULATOR_IPAD"); then
     record "iPad layout tests" "FAILED (no test simulator for \"$SIMULATOR_IPAD\")"
     return
   fi
   run_xcodebuild "iPad layout tests (en)" "$ipad_udid" ipad \
-    -only-testing:UjelangTests/IPadLayoutTests
+    -only-testing:QumaraTests/IPadLayoutTests
   run_xcodebuild "iPad layout tests (de)" "$ipad_udid" ipad-de \
     -testLanguage de -testRegion CH \
-    -only-testing:UjelangTests/IPadLayoutTests/testSidebarLayoutGerman
+    -only-testing:QumaraTests/IPadLayoutTests/testSidebarLayoutGerman
 }
 
 # What the Mac version does differently is tested on the simulator (MacTests); this only shows that it builds.
@@ -178,8 +178,8 @@ run_mac() {
   fi
   echo "==> xcodebuild build: Mac"
   if xcodebuild build \
-      -project Ujelang.xcodeproj \
-      -scheme Ujelang \
+      -project Qumara.xcodeproj \
+      -scheme Qumara \
       -destination "platform=macOS,variant=Mac Catalyst" \
       -derivedDataPath "$DERIVED_DATA" \
       CODE_SIGNING_ALLOWED=NO 2>&1 | tee "$log"; then
@@ -189,14 +189,14 @@ run_mac() {
   fi
   # Xcode registers what it built, and macOS would offer the unsigned app for qumara:// links and its widgets.
   /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister \
-    -u "$PWD/$DERIVED_DATA/Build/Products/Debug-maccatalyst/Ujelang.app" >/dev/null 2>&1 || true
+    -u "$PWD/$DERIVED_DATA/Build/Products/Debug-maccatalyst/Qumara.app" >/dev/null 2>&1 || true
 }
 
 build_watch() { # result name, platform, log name
   local name="$1" log="$LOG_DIR/$3.log"
   echo "==> xcodebuild build: $name"
   if xcodebuild build \
-      -project Ujelang.xcodeproj \
+      -project Qumara.xcodeproj \
       -scheme QumaraWatch \
       -destination "generic/platform=$2" \
       -derivedDataPath "$DERIVED_DATA" \

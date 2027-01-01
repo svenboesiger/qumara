@@ -1,7 +1,7 @@
 #if !targetEnvironment(macCatalyst)
 import AppIntents
 import Foundation
-import UjelangCore
+import QumaraCore
 
 // Everything about the Control Center button is here and in `OpenSiteControl.swift`; controls don't exist on
 // Mac Catalyst.
@@ -43,7 +43,7 @@ struct OpenSiteControlIntent: AppIntent {
 
     @MainActor
     func perform() async throws -> some IntentResult {
-        try save(containerURL: UjelangIdentifiers.sharedContainerURL())
+        try save(containerURL: QumaraIdentifiers.sharedContainerURL())
         // In the app this can run after the scene became active.
         NotificationCenter.default.post(name: PendingRouteStore.didSave, object: nil)
         return .result()

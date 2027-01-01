@@ -1,7 +1,7 @@
 import AppIntents
 import SwiftUI
-import UjelangCore
-import UjelangDesign
+import QumaraCore
+import QumaraDesign
 import WidgetKit
 
 /// Complications with one site's visits today and the time of the number. A tap opens the site in the Watch app.
