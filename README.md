@@ -7,6 +7,7 @@ Your [Matomo](https://matomo.org) analytics on iPhone, iPad and Apple Watch, wit
 <p>
   <img src="docs/images/overview.webp" width="300" alt="Overview of all sites with visits, revenue and trends">
   <img src="docs/images/what-changed.webp" width="300" alt="The card What Changed in Qumara">
+  <img src="docs/images/widgets.webp" width="180" alt="Qumara widgets on an iPhone Home Screen">
 </p>
 
 ## What it does

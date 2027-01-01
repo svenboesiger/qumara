@@ -3,7 +3,9 @@
 ## What you need
 
 - A Mac with a current Xcode, including the iOS and watchOS components. The iOS app contains the Watch app.
-- [XcodeGen](https://github.com/yonaskolb/XcodeGen). `project.yml` is the source of `Ujelang.xcodeproj`: change settings there and run `xcodegen generate`.
+- For the app tests, the iOS 26.5 simulator (Xcode → Settings → Components). The snapshot images were recorded on it.
+- About 160 MB for the download, mostly snapshot images.
+- [XcodeGen](https://github.com/yonaskolb/XcodeGen). `project.yml` is the source of `Ujelang.xcodeproj`: change settings there and run `xcodegen generate`. XcodeGen writes the name of your download folder into `project.pbxproj`; if that is the only change, leave it out of your commit.
 
 For the simulator you need no Apple developer account. If Xcode asks for a team, use the signing options of `scripts/test.sh`.
 
@@ -44,7 +46,7 @@ scripts/test.sh          # all of it
 
 Tests use made-up answers and never contact a server.
 
-The snapshot tests compare screens with the images in `UjelangTests/__Snapshots__`. These were recorded on an iPhone 17 Pro and an iPad Pro 13-inch (M5) simulator with the iOS version named in `scripts/test.sh`; on others they can fail without a fault in your code. To record them again, set `UJELANG_RECORD_SNAPSHOTS=1` in the scheme's test environment. Please add only images your change affects.
+The snapshot tests compare screens with the images in `UjelangTests/__Snapshots__`. These were recorded on an iPhone 17 Pro and an iPad Pro 13-inch (M5) simulator with iOS 26.5; on others they can fail without a fault in your code. To record them again, set `UJELANG_RECORD_SNAPSHOTS=1` in the scheme's test environment. Please add only images your change affects.
 
 ## How Qumara talks to Matomo
 
