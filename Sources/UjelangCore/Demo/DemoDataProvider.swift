@@ -99,11 +99,19 @@ public enum DemoDataProvider: Sendable {
         let spec = siteSpecs.first(where: { $0.site.id == siteID }) ?? siteSpecs[0]
         let dayCount = start.days(to: end) + 1
         let days = (0..<dayCount).map { start.adding(days: $0) }
-        let values = days.map { customDayVisits(spec: spec, day: $0) }
+        // Today and yesterday have the visits their own presets show, so that a range never has fewer than its days.
+        let today = DayStamp(date: now)
+        let yesterday = today.adding(days: -1)
+        func visits(on day: DayStamp) -> Int {
+            if day == today { return spec.today.visits }
+            if day == yesterday { return spec.yesterday.visits }
+            return customDayVisits(spec: spec, day: day)
+        }
+        let values = days.map { visits(on: $0) }
         let total = values.reduce(0, +)
         let previousEnd = start.adding(days: -1)
         let previousTotal = (0..<dayCount)
-            .map { customDayVisits(spec: spec, day: previousEnd.adding(days: -$0)) }
+            .map { visits(on: previousEnd.adding(days: -$0)) }
             .reduce(0, +)
 
         let sparkline: [SparklinePoint]

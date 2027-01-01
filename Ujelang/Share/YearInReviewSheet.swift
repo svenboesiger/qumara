@@ -30,23 +30,23 @@ struct YearInReviewSheet: View {
 
                 if let content {
                     options
-                    Section {
-                        ShareLink(
-                            item: YearInReviewImage(content: content),
-                            preview: SharePreview(Text(verbatim: content.title), image: Image(systemName: "chart.bar.xaxis"))
-                        ) {
-                            Label("Share image", systemImage: "square.and.arrow.up")
-                                .frame(maxWidth: .infinity)
-                        }
-                    } footer: {
-                        Text("The picture is made on this device. It goes only where you share it.")
-                    }
                 } else if viewModel.selectableYears.count > 1 {
                     Section { yearPicker }
+                        .listRowBackground(SwissTheme.surface)
                 }
             }
             .listSectionSpacing(.compact)
-            .contentMargins(.top, 8, for: .scrollContent)
+            .contentMargins(.top, 0, for: .scrollContent)
+            // The picture starts right below the title: no room for a header the first section doesn't have.
+            .environment(\.defaultMinListHeaderHeight, 0)
+            .scrollContentBackground(.hidden)
+            .background(SwissTheme.canvas.ignoresSafeArea())
+            // Below the list, not in it: the button stays in view however tall the picture is.
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                if let content {
+                    shareButton(content)
+                }
+            }
             .tint(SwissTheme.cobalt)
             .navigationTitle("Year in Review")
             .navigationBarTitleDisplayMode(.inline)
@@ -64,6 +64,21 @@ struct YearInReviewSheet: View {
         }
     }
 
+    private func shareButton(_ content: YearInReviewContent) -> some View {
+        ShareLink(
+            item: YearInReviewImage(content: content),
+            preview: SharePreview(Text(verbatim: content.title), image: Image(systemName: "chart.bar.xaxis"))
+        ) {
+            Label("Share image", systemImage: "square.and.arrow.up")
+                .font(.body.weight(.semibold))
+                .frame(maxWidth: .infinity, minHeight: 28)
+        }
+        .buttonStyle(.borderedProminent)
+        .padding(.horizontal, 20)
+        .padding(.vertical, 10)
+        .background(SwissTheme.canvas)
+    }
+
     private var options: some View {
         Section {
             Picker("Format", selection: $viewModel.format) {
@@ -76,7 +91,10 @@ struct YearInReviewSheet: View {
                 yearPicker
             }
             Toggle("Show site name", isOn: $viewModel.showsSiteName)
+        } footer: {
+            Text("The picture is made on this device. It goes only where you share it.")
         }
+        .listRowBackground(SwissTheme.surface)
     }
 
     private var yearPicker: some View {

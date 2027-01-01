@@ -848,12 +848,12 @@
         }
       }
     },
-    "Each site shows for %lld seconds. The screen stays on while the wall display is open, so keep the device on power. Tap the screen to close it.": {
+    "Each site shows for %lld seconds. The screen stays on while the wall display is open, so keep the device on power. Tap the screen to show the Close button.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jede Website wird %lld Sekunden lang gezeigt. Der Bildschirm bleibt an, solange die Wandanzeige offen ist: Lass das Gerät also am Strom. Tippe auf den Bildschirm, um sie zu schließen."
+            "value": "Jede Website wird %lld Sekunden lang gezeigt. Der Bildschirm bleibt an, solange die Wandanzeige offen ist: Lass das Gerät also am Strom. Tippe auf den Bildschirm, um die Schaltfläche „Schließen“ zu zeigen."
           }
         }
       }

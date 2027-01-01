@@ -29,6 +29,7 @@ struct ReportOptionsSheet: View {
                 } footer: {
                     Text("Parts without figures in this period are left out.")
                 }
+                .listRowBackground(SwissTheme.surface)
 
                 Section {
                     Text("\(pageCount) pages", comment: "Length of the PDF report, e.g. 3 pages")
@@ -36,6 +37,7 @@ struct ReportOptionsSheet: View {
                 } footer: {
                     Text("The report is made on this device from the figures on your dashboard.")
                 }
+                .listRowBackground(SwissTheme.surface)
 
                 Section {
                     ShareLink(
@@ -48,7 +50,10 @@ struct ReportOptionsSheet: View {
                             .frame(maxWidth: .infinity)
                     }
                 }
+                .listRowBackground(SwissTheme.surface)
             }
+            .scrollContentBackground(.hidden)
+            .background(SwissTheme.canvas.ignoresSafeArea())
             .tint(SwissTheme.cobalt)
             .navigationTitle("PDF Report")
             .navigationBarTitleDisplayMode(.inline)
@@ -60,7 +65,8 @@ struct ReportOptionsSheet: View {
                 }
             }
         }
-        .presentationDetents([.medium, .large])
+        // Full height: at half height the share button was below the fold on an upright iPad.
+        .presentationDetents([.large])
     }
 }
 

@@ -43,7 +43,7 @@ struct PlatformTexts: Sendable {
     var wallHint: LocalizedStringKey {
         isMac
             ? "Each site shows for \(WallRotation.pageSeconds) seconds. The screen stays on while the wall display is open. Click it, or press Escape, to close it."
-            : "Each site shows for \(WallRotation.pageSeconds) seconds. The screen stays on while the wall display is open, so keep the device on power. Tap the screen to close it."
+            : "Each site shows for \(WallRotation.pageSeconds) seconds. The screen stays on while the wall display is open, so keep the device on power. Tap the screen to show the Close button."
     }
 
     /// Where Apple Intelligence is turned on.

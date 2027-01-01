@@ -49,6 +49,9 @@ extension DemoDataProvider {
         let pages = dashboard.topPages
         let pageviews = pages.first { $0.pageURL == url }?.value ?? max(1, Int(Double(total) * Double(6 + seed % 30) / 1_000))
         func part(_ share: Double, of whole: Int) -> Int { Int((Double(whole) * share).rounded()) }
+        // The load time Page Speed shows for this page, when it lists it.
+        let listedLoadTime = pageSpeed(siteID: siteID, range: range, segment: segment, now: now).rows
+            .first { $0.url == url }?.seconds
 
         let visits = max(1, part(0.78, of: pageviews))
         let entries = part(0.22 + Double(seed % 20) / 100, of: pageviews)
@@ -61,7 +64,7 @@ extension DemoDataProvider {
             bounceRate: FlexiblePercent(Double(28 + seed % 31)),
             exitRate: FlexiblePercent((Double(exits) / Double(visits) * 1_000).rounded() / 10),
             avgTimeOnPageSeconds: 35 + seed % 120,
-            avgLoadTimeSeconds: 0.4 + Double(seed % 90) / 100
+            avgLoadTimeSeconds: listedLoadTime ?? 0.4 + Double(seed % 90) / 100
         )
 
         // The page's share of a usual day, in the week cycle of `rowEvolution`.
