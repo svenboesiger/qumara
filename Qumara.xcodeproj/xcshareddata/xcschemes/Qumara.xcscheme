@@ -16,7 +16,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "A4337353E6FBD28A29B51B15"
+               BlueprintIdentifier = "ED1F562E4B34C48F14B5854E"
                BuildableName = "Qumara.app"
                BlueprintName = "Qumara"
                ReferencedContainer = "container:Qumara.xcodeproj">
@@ -30,7 +30,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "43D95471C9304CEB8F08C036"
+               BlueprintIdentifier = "B0EB081E7C3874AF4A1B9639"
                BuildableName = "QumaraWidget.appex"
                BlueprintName = "QumaraWidget"
                ReferencedContainer = "container:Qumara.xcodeproj">
@@ -49,7 +49,7 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A4337353E6FBD28A29B51B15"
+            BlueprintIdentifier = "ED1F562E4B34C48F14B5854E"
             BuildableName = "Qumara.app"
             BlueprintName = "Qumara"
             ReferencedContainer = "container:Qumara.xcodeproj">
@@ -61,7 +61,7 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "B8336B51B58D7A6A58DD3874"
+               BlueprintIdentifier = "A554531BA361D621E1862FA9"
                BuildableName = "QumaraTests.xctest"
                BlueprintName = "QumaraTests"
                ReferencedContainer = "container:Qumara.xcodeproj">
@@ -85,7 +85,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A4337353E6FBD28A29B51B15"
+            BlueprintIdentifier = "ED1F562E4B34C48F14B5854E"
             BuildableName = "Qumara.app"
             BlueprintName = "Qumara"
             ReferencedContainer = "container:Qumara.xcodeproj">
@@ -104,7 +104,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A4337353E6FBD28A29B51B15"
+            BlueprintIdentifier = "ED1F562E4B34C48F14B5854E"
             BuildableName = "Qumara.app"
             BlueprintName = "Qumara"
             ReferencedContainer = "container:Qumara.xcodeproj">

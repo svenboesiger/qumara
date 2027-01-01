@@ -16,7 +16,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "44D5F8C758858731AB2225F8"
+               BlueprintIdentifier = "AFD75EEDDBFD9D717FEAF8B8"
                BuildableName = "QumaraWatch.app"
                BlueprintName = "QumaraWatch"
                ReferencedContainer = "container:Qumara.xcodeproj">
@@ -30,7 +30,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "EABE2A77082A49F8139758E3"
+               BlueprintIdentifier = "094306981490453955D7B3BB"
                BuildableName = "QumaraWatchWidget.appex"
                BlueprintName = "QumaraWatchWidget"
                ReferencedContainer = "container:Qumara.xcodeproj">
@@ -47,7 +47,7 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "44D5F8C758858731AB2225F8"
+            BlueprintIdentifier = "AFD75EEDDBFD9D717FEAF8B8"
             BuildableName = "QumaraWatch.app"
             BlueprintName = "QumaraWatch"
             ReferencedContainer = "container:Qumara.xcodeproj">
@@ -70,7 +70,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "44D5F8C758858731AB2225F8"
+            BlueprintIdentifier = "AFD75EEDDBFD9D717FEAF8B8"
             BuildableName = "QumaraWatch.app"
             BlueprintName = "QumaraWatch"
             ReferencedContainer = "container:Qumara.xcodeproj">
@@ -89,7 +89,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "44D5F8C758858731AB2225F8"
+            BlueprintIdentifier = "AFD75EEDDBFD9D717FEAF8B8"
             BuildableName = "QumaraWatch.app"
             BlueprintName = "QumaraWatch"
             ReferencedContainer = "container:Qumara.xcodeproj">
